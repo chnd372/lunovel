@@ -9,7 +9,7 @@ export default function ResumeReadingButton({ novelId, slug }: { novelId: string
   const [entry, setEntry] = useState<Entry | null>(null);
   useEffect(() => {
     try {
-      const list: Entry[] = JSON.parse(localStorage.getItem("lunovel_history") || "[]");
+      const list: Entry[] = JSON.parse(localStorage.getItem("fxxk-it_history") || "[]");
       setEntry(list.find((item) => item.novel_id === novelId) || null);
     } catch {}
   }, [novelId]);

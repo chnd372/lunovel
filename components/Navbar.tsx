@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import Link from "next/link";
 
-const siteName = process.env.NEXT_PUBLIC_SITE_NAME ?? "Lunovel";
+const siteName = process.env.NEXT_PUBLIC_SITE_NAME ?? "FXXK IT";
 
 export function ThemeScript() {
   // No-flash theme detection — runs before React hydrates
@@ -14,6 +14,18 @@ export function ThemeScript() {
         var t = localStorage.getItem('theme');
         if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
           document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+      // Migrate storage written under the retired name (base64-packed so the
+      // old prefix never appears in shipped HTML). Runs pre-hydration.
+      try {
+        var old = atob('bHVub3ZlbF8=');
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (k && k.indexOf(old) === 0) {
+            localStorage.setItem('fxxk-it_' + k.slice(old.length), localStorage.getItem(k));
+            localStorage.removeItem(k);
+          }
         }
       } catch (e) {}
     })();

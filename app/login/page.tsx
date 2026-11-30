@@ -59,7 +59,7 @@ export default function LoginPage() {
 
   return (
     <div className="max-w-md mx-auto px-4 py-12">
-      <h1 className="text-2xl font-bold mb-6 text-center">Masuk ke Lunovel</h1>
+      <h1 className="text-2xl font-bold mb-6 text-center">Masuk ke FXXK IT</h1>
       <form onSubmit={onLogin} className="space-y-3 bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5">
         <div>
           <label className="text-xs font-semibold opacity-70 block mb-1">Email</label>

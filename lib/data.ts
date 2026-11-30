@@ -1,7 +1,7 @@
 import type { Novel, Chapter } from "./types";
 
 /**
- * Data access layer for Lunovel.
+ * Data access layer for FXXK IT.
  * - Tries Supabase first if env vars are set
  * - Falls back to local JSON in /data (zero-config)
  */

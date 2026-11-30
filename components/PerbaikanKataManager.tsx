@@ -92,7 +92,7 @@ export default function PerbaikanKataManager({ novel }: Props) {
 
   function notifyChange() {
     if (typeof window === "undefined") return;
-    window.dispatchEvent(new CustomEvent("lunovel:perbaikan-changed", {
+    window.dispatchEvent(new CustomEvent("fxxk-it:perbaikan-changed", {
       detail: { slug: novel.slug },
     }));
   }

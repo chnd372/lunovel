@@ -15,7 +15,7 @@ import MobileLatestChapters from "@/components/MobileLatestChapters";
 
 export const dynamic = "force-dynamic";
 
-const siteName = process.env.NEXT_PUBLIC_SITE_NAME ?? "Lunovel";
+const siteName = process.env.NEXT_PUBLIC_SITE_NAME ?? "FXXK IT";
 
 export const metadata: Metadata = {
   title: `${siteName} - Baca Novel Gratis Online`,
@@ -73,7 +73,7 @@ export default async function HomePage() {
             
             <h1 className="text-5xl lg:text-7xl font-heading font-extrabold leading-[1.1] tracking-tight drop-shadow-sm">
               <span className="text-transparent bg-clip-text bg-gradient-to-br from-black to-black/60 dark:from-white dark:to-white/60">
-                {featured?.novel.title || "Selamat datang di Lunovel"}
+                {featured?.novel.title || "Selamat datang di FXXK IT"}
               </span>
             </h1>
             

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import type { Novel } from "@/lib/types";
 import { supabase } from "@/lib/supabase";
 
-const KEY = "lunovel_bookmarks";
+const KEY = "fxxk-it_bookmarks";
 
 function getBookmarks(): string[] {
   if (typeof window === "undefined") return [];

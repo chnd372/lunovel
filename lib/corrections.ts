@@ -21,7 +21,7 @@ export interface Correction {
   resolved_at?: string;
 }
 
-const CORRECTIONS_KEY = "lunovel_corrections";
+const CORRECTIONS_KEY = "fxxk-it_corrections";
 
 function generateId(): string {
   return `corr_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;

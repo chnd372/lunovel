@@ -8,7 +8,7 @@ interface Props {
   searchParams: { q?: string; genre?: string; status?: string; type?: string };
 }
 
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "Lunovel";
+const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "FXXK IT";
 
 export function generateMetadata({ searchParams }: Props): Metadata {
   const { q, genre, status, type } = searchParams;

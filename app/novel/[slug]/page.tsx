@@ -16,7 +16,7 @@ interface Props {
   searchParams: Promise<{ sort?: string }>;
 }
 
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "Lunovel";
+const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "FXXK IT";
 
 // Sinopsis → meta description (≤ 160 chars, word-boundary safe).
 function truncate(text: string, max = 160): string {

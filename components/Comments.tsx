@@ -15,7 +15,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Comment, CommentNode } from "@/lib/comments-types";
 
-const STORAGE_KEY = "lunovel_comment_author";
+const STORAGE_KEY = "fxxk-it_comment_author";
 
 interface SavedAuthor {
   name: string;

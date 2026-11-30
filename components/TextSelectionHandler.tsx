@@ -102,7 +102,7 @@ export default function TextSelectionHandler({
       } catch (err) {}
       
       try {
-        window.dispatchEvent(new CustomEvent("lunovel:perbaikan-changed", {
+        window.dispatchEvent(new CustomEvent("fxxk-it:perbaikan-changed", {
           detail: { slug: novelSlug },
         }));
       } catch {}

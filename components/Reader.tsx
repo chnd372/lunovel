@@ -23,8 +23,8 @@ interface Props {
   allChapters: { number: number; title?: string }[];
 }
 
-const SETTINGS_KEY = "lunovel_reader_settings";
-const HISTORY_KEY = "lunovel_history";
+const SETTINGS_KEY = "fxxk-it_reader_settings";
+const HISTORY_KEY = "fxxk-it_history";
 
 const defaultSettings: ReaderSettings = {
   theme: "dark",
@@ -186,7 +186,7 @@ export default function Reader({ novel, chapter, prevChapter, nextChapter, allCh
   // Restore last scroll position for this chapter
   useEffect(() => {
     try {
-      const key = `lunovel_scroll_${novel.id}_${chapter.number}`;
+      const key = `fxxk-it_scroll_${novel.id}_${chapter.number}`;
       const saved = localStorage.getItem(key);
       if (saved) {
         const y = parseInt(saved, 10);
@@ -225,8 +225,8 @@ export default function Reader({ novel, chapter, prevChapter, nextChapter, allCh
         setPerbaikanVersion((v: number) => v + 1);
       }
     }
-    window.addEventListener("lunovel:perbaikan-changed", onChange);
-    return () => window.removeEventListener("lunovel:perbaikan-changed", onChange);
+    window.addEventListener("fxxk-it:perbaikan-changed", onChange);
+    return () => window.removeEventListener("fxxk-it:perbaikan-changed", onChange);
   }, [novel.slug]);
 
   // Fetch shared find/replace rules from API on mount (KV authoritative, local cache fallback)
@@ -242,7 +242,7 @@ export default function Reader({ novel, chapter, prevChapter, nextChapter, allCh
   // that wasn't covered by the string-level pass (e.g. rules added by a
   // sibling tab, or rules whose `dari` contains HTML-breaking chars that
   // would have been stripped in the dangerouslySetInnerHTML path).
-  // Also re-runs on every lunovel:perbaikan-changed event.
+  // Also re-runs on every fxxk-it:perbaikan-changed event.
   useEffect(() => {
     if (typeof window === "undefined") return;
     const container = contentRef.current;
@@ -273,11 +273,11 @@ export default function Reader({ novel, chapter, prevChapter, nextChapter, allCh
     mo.observe(container, { childList: true, subtree: true });
 
     function onChange() { run(); }
-    window.addEventListener("lunovel:perbaikan-changed", onChange);
+    window.addEventListener("fxxk-it:perbaikan-changed", onChange);
     return () => {
       mo.disconnect();
       clearTimeout((run as any)._t);
-      window.removeEventListener("lunovel:perbaikan-changed", onChange);
+      window.removeEventListener("fxxk-it:perbaikan-changed", onChange);
     };
   }, [novel.slug, chapter.id]);
 
@@ -299,7 +299,7 @@ export default function Reader({ novel, chapter, prevChapter, nextChapter, allCh
       const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
       setProgress(Math.min(100, Math.max(0, pct)));
       try {
-        localStorage.setItem(`lunovel_scroll_${novel.id}_${chapter.number}`, String(scrollTop));
+        localStorage.setItem(`fxxk-it_scroll_${novel.id}_${chapter.number}`, String(scrollTop));
       } catch {}
       // Save history when past 20%
       if (pct > 20) {
@@ -439,7 +439,7 @@ export default function Reader({ novel, chapter, prevChapter, nextChapter, allCh
     return `${window.location.origin}/read/${novel.slug}/${chapter.number}`;
   }
   function buildShareText() {
-    return `Baca ${novel.title} Ch ${chapter.number} di Lunovel`;
+    return `Baca ${novel.title} Ch ${chapter.number} di FXXK IT`;
   }
 
   async function copyLink() {

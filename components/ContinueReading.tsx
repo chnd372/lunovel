@@ -14,7 +14,7 @@ type HistoryEntry = {
   read_at: string;
 };
 
-const HISTORY_KEY = "lunovel_history";
+const HISTORY_KEY = "fxxk-it_history";
 
 export default function ContinueReading() {
   const [entry, setEntry] = useState<HistoryEntry | null>(null);

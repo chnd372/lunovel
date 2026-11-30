@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate default OG image for Lunovel (1200x630)."""
+"""Generate default OG image for FXXK IT (1200x630)."""
 from PIL import Image, ImageDraw, ImageFont
 import os
 
@@ -43,10 +43,10 @@ def center_text(text, font, y, fill=(255, 255, 255)):
     tw = bbox[2] - bbox[0]
     draw.text(((W - tw) / 2, y), text, font=font, fill=fill)
 
-center_text("🌙 Lunovel", font_brand, 180)
+center_text("FXXK IT", font_brand, 180)
 center_text("Baca Novel Gratis Online", font_tagline, 360)
 center_text("Terjemahan · Original · Update Setiap Hari", font_sub, 440)
-center_text("lunovel.vercel.app", font_sub, 540, fill=(250, 204, 21))
+center_text("fxxk-it.pages.dev", font_sub, 540, fill=(250, 204, 21))
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 img.save(OUT, "PNG", optimize=True)

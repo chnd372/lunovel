@@ -14,8 +14,8 @@ interface HistoryEntry {
   read_at: string;
 }
 
-const HIST_KEY = "lunovel_history";
-const BM_KEY = "lunovel_bookmarks";
+const HIST_KEY = "fxxk-it_history";
+const BM_KEY = "fxxk-it_bookmarks";
 
 export default function ProfileClient() {
   const [bookmarks, setBookmarks] = useState<string[]>([]);

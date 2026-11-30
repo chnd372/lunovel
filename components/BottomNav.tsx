@@ -31,7 +31,7 @@ export default function BottomNav() {
   // so the tab is always navigable.
   useEffect(() => {
     try {
-      const raw = localStorage.getItem("lunovel_history");
+      const raw = localStorage.getItem("fxxk-it_history");
       if (!raw) return;
       const hist = JSON.parse(raw) as Array<{
         novel_slug?: string;

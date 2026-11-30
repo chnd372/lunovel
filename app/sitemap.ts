@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { promises as fs } from "fs";
 import path from "path";
 
-const SITE = "https://lunovel.vercel.app";
+const SITE = "https://fxxk-it.pages.dev";
 
 // Generated at build time (default Next.js behavior for sitemap).
 // force-dynamic is INTENTIONALLY avoided: that would try fs reads

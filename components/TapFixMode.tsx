@@ -259,7 +259,7 @@ export default function TapFixMode({ slug, contentRef, nickname }: Props) {
     setPending(null);
     setSavedToast(true);
     setTimeout(() => setSavedToast(false), 2000);
-    window.dispatchEvent(new CustomEvent("lunovel:perbaikan-changed", {
+    window.dispatchEvent(new CustomEvent("fxxk-it:perbaikan-changed", {
       detail: { slug },
     }));
   }

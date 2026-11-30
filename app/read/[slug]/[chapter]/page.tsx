@@ -10,7 +10,7 @@ interface Props {
   params: Promise<{ slug: string; chapter: string }>;
 }
 
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "Lunovel";
+const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "FXXK IT";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, chapter: chapterSlug } = await params;

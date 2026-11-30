@@ -12,9 +12,9 @@ The active backend is logged once per process in the server console.
 
 ## Setup — Vercel KV (fastest, recommended)
 
-1. Vercel dashboard → your `lunovel` project → **Storage** tab → **Create Database** → **KV**
-2. Pick a region close to your readers, give it a name (e.g. `lunovel-kv`)
-3. Click **Connect to Project** → `lunovel`
+1. Vercel dashboard → your `fxxk-it` project → **Storage** tab → **Create Database** → **KV**
+2. Pick a region close to your readers, give it a name (e.g. `fxxk-it-kv`)
+3. Click **Connect to Project** → `fxxk-it`
 4. Vercel auto-injects `KV_REST_API_URL` and `KV_REST_API_TOKEN` into your Production / Preview / Dev environments
 5. Redeploy — comments will start working immediately
 
@@ -23,7 +23,7 @@ Free tier: 30,000 commands/day, 256 MB storage — plenty for a reader site.
 ## Setup — Supabase (more features, real-time ready)
 
 1. Supabase dashboard → **SQL Editor** → New query → paste contents of [`supabase/migrations/001_comments.sql`](./supabase/migrations/001_comments.sql) → Run
-2. Vercel dashboard → `lunovel` → **Settings** → **Environment Variables** → add
+2. Vercel dashboard → `fxxk-it` → **Settings** → **Environment Variables** → add
    - `NEXT_PUBLIC_SUPABASE_URL` = your project URL
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY` = your `anon` / `public` API key
 3. Redeploy
