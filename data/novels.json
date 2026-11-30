@@ -434,5 +434,34 @@
     "created_at": "2024-01-01T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z",
     "total_chapters": 1132
+  },
+  {
+    "id": "eternal-tale",
+    "slug": "eternal-tale",
+    "title": "Eternal Tale",
+    "alt_titles": [
+      "Eternal Life at the Start, Surviving to the End of Time",
+      "开局长生万古，苟到天荒地老"
+    ],
+    "author": "紫灵风雪 (Zi Ling Feng Xue)",
+    "status": "completed",
+    "type": "Web Novel",
+    "language": "id",
+    "original_language": "Chinese",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Slice of Life",
+      "Xianxia"
+    ],
+    "description": "【Ringan dan jenaka + Tanpa tokoh utama wanita + Tanpa alur yang menyedihkan/tragis + Protagonis yang gigih bertahan hidup】— hati-hati, cerita ini sangat memikat. Chen Xun berpindah ke dunia kultivasi yang luas dan tak bertepi. Ia membangkitkan \"Sistem Kenaikan Abadi\" (Immortal Ascension System), yang secara tak terduga memberinya seorang pendamping: seekor makhluk spiritual yang berumur panjang. Aku, Chen Xun, tidak tertarik pada pertarungan ataupun pembunuhan, dan aku juga tidak berniat memancing masalah dengan siapa pun. Aku hanya ingin berkelana menjelajahi dunia bersama si lembu tua milikku dan menyaksikan segala keindahan yang ada. Namun, suatu hari, tanpa sengaja aku menemukan sebuah rahasia….",
+    "cover": "/covers/eternal-tale.jpg",
+    "release_year": 2022,
+    "rating": 4.5,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z",
+    "total_chapters": 200
   }
 ]
