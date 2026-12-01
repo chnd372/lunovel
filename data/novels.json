@@ -463,5 +463,33 @@
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z",
     "total_chapters": 200
+  },
+  {
+    "id": "journey-of-the-fate-destroying-emperor",
+    "slug": "journey-of-the-fate-destroying-emperor",
+    "title": "Journey of the Fate Destroying Emperor",
+    "alt_titles": [
+      "逆命天帝之旅",
+      "JOFTDE"
+    ],
+    "author": "LazySageDao (紫灵风雪)",
+    "status": "ongoing",
+    "type": "Web Novel",
+    "language": "id",
+    "original_language": "Chinese",
+    "genres": [
+      "Xianxia",
+      "Action",
+      "Martial Arts",
+      "Romance",
+      "Fantasy"
+    ],
+    "description": "Setelah bereinkarnasi ke dalam dunia yang dihuni oleh para Dewa, Iblis, dan Kaisar Agung, Wang Wei memulai perjalanan untuk mengemban Mandat Surga, membuktikan Dao-nya, dan menobatkan dirinya sebagai Kaisar Agung—sosok Tertinggi yang mengawasi berbagai dunia dan ras. Namun, Dao yang ia tempuh melibatkan sikap meremehkan takdir beserta segala kemuliaan yang menyertainya. Lantas, apa yang menanti sang protagonis dalam perjalanannya yang penuh liku untuk menentang, bahkan mengendalikan takdir? Di saat ia memegang kendali atas nasib berbagai ras dan dunia, mungkinkah takdir justru sedang mempermainkannya? Bisakah ia melepaskan diri dari belenggu takdir yang justru ia kendalikan sendiri? Peringatan: tidak ada elemen \"Tuan Muda\" arogan maupun adegan menampar wajah.",
+    "cover": "/covers/journey-of-the-fate-destroying-emperor.jpg",
+    "release_year": 2021,
+    "rating": 4.6,
+    "created_at": "2026-12-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z",
+    "total_chapters": 115
   }
 ]
