@@ -491,5 +491,38 @@
     "created_at": "2026-12-01T00:00:00Z",
     "updated_at": "2026-12-01T00:00:00Z",
     "total_chapters": 115
+  },
+  {
+    "id": "i-can-see-through-everything",
+    "slug": "i-can-see-through-everything",
+    "title": "I Can See Through Everything",
+    "alt_titles": [
+      "I Can See Through All Information",
+      "I Can See Through the Information of All Things",
+      "我能看穿万物信息"
+    ],
+    "author": "Salted Fish King Zhizhi (咸鱼王之之)",
+    "status": "ongoing",
+    "type": "Web Novel",
+    "language": "id",
+    "original_language": "Chinese",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts",
+      "Shounen",
+      "Supernatural",
+      "Xianxia",
+      "Xuanhuan",
+      "Romance"
+    ],
+    "description": "Bereinkarnasi menjadi seorang pemuda miskin di sebuah desa pegunungan yang tak bernama di dunia lain, Lu Qing mendapati dirinya memiliki kemampuan istimewa: ia dapat melihat informasi dari segala hal. 【Rumput Tulang Sapi, kualitas rata-rata, obat, untuk cedera tulang】 【Ikan Mas Bulan Merah, kualitas istimewa, tonik kelas atas】 【Kelinci Abu-abu, kelinci liar biasa, bisa dimakan】 Berkat kemampuan itu ia bertahan hidup, menemukan bahan obat langka, dan perlahan mengubah nasibnya. Hingga suatu hari, ia melihat sesosok figur terbang melintasi langit, dan dunia yang selama ini ia anggap biasa mulai terbuka—dunia para praktisi bela diri, klan kuno, dan rahasia yang jauh lebih luas dari desanya.",
+    "cover": "/covers/i-can-see-through-everything.jpg",
+    "release_year": 2024,
+    "rating": 4.5,
+    "created_at": "2026-12-02T00:00:00Z",
+    "updated_at": "2026-12-02T00:00:00Z",
+    "total_chapters": 199
   }
 ]

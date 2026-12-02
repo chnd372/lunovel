@@ -14,6 +14,7 @@ import wlhciMeta from "@/data/chapters/who-let-him-cultivate-immortality-meta.js
 import sainthoodMeta from "@/data/chapters/when-i-achieved-sainthood-meta.json";
 import etMeta from "@/data/chapters/eternal-tale-meta.json";
 import jofdeMeta from "@/data/chapters/journey-of-the-fate-destroying-emperor-meta.json";
+import icsqMeta from "@/data/chapters/i-can-see-through-everything-meta.json";
 
 interface ChapterMetaEntry {
   chunk_idx: number;
@@ -46,6 +47,7 @@ const META: Record<string, NovelMeta> = {
   "when-i-achieved-sainthood": sainthoodMeta as NovelMeta,
   "eternal-tale": etMeta as NovelMeta,
   "journey-of-the-fate-destroying-emperor": jofdeMeta as NovelMeta,
+  "i-can-see-through-everything": icsqMeta as NovelMeta,
 };
 
 async function loadChunk(novelId: string, chunkIdx: number): Promise<Chapter[]> {
