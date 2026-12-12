@@ -1,0 +1,1388 @@
+{
+ "novel_id": "no-money-to-cultivate-immortality",
+ "total_chapters": 230,
+ "chunks": 5,
+ "chunk_size": 50,
+ "chapter_map": {
+  "1": {
+   "chunk_idx": 0,
+   "local_idx": 0,
+   "title": "Wawancara",
+   "word_count": 1257
+  },
+  "2": {
+   "chunk_idx": 0,
+   "local_idx": 1,
+   "title": "Permulaan",
+   "word_count": 1050
+  },
+  "3": {
+   "chunk_idx": 0,
+   "local_idx": 2,
+   "title": "Permulaan",
+   "word_count": 1044
+  },
+  "4": {
+   "chunk_idx": 0,
+   "local_idx": 3,
+   "title": "Sekolah",
+   "word_count": 1213
+  },
+  "5": {
+   "chunk_idx": 0,
+   "local_idx": 4,
+   "title": "Sekolah",
+   "word_count": 1243
+  },
+  "6": {
+   "chunk_idx": 0,
+   "local_idx": 5,
+   "title": "Pendidikan Jasmani",
+   "word_count": 1434
+  },
+  "7": {
+   "chunk_idx": 0,
+   "local_idx": 6,
+   "title": "Pendidikan Jasmani",
+   "word_count": 1197
+  },
+  "8": {
+   "chunk_idx": 0,
+   "local_idx": 7,
+   "title": "Mengundang Dewa",
+   "word_count": 1232
+  },
+  "9": {
+   "chunk_idx": 0,
+   "local_idx": 8,
+   "title": "Mengundang Dewa",
+   "word_count": 1094
+  },
+  "10": {
+   "chunk_idx": 0,
+   "local_idx": 9,
+   "title": "Feathered Tome",
+   "word_count": 1213
+  },
+  "11": {
+   "chunk_idx": 0,
+   "local_idx": 10,
+   "title": "Kebebasan",
+   "word_count": 1471
+  },
+  "12": {
+   "chunk_idx": 0,
+   "local_idx": 11,
+   "title": "Kesenjangan Antarmanusia",
+   "word_count": 1904
+  },
+  "13": {
+   "chunk_idx": 0,
+   "local_idx": 12,
+   "title": "Kepedulian Seorang Guru",
+   "word_count": 1272
+  },
+  "14": {
+   "chunk_idx": 0,
+   "local_idx": 13,
+   "title": "Kerja",
+   "word_count": 1779
+  },
+  "15": {
+   "chunk_idx": 0,
+   "local_idx": 14,
+   "title": "Persaingan Sengit dan Pemurnian Tubuh Tingkat 3",
+   "word_count": 1563
+  },
+  "16": {
+   "chunk_idx": 0,
+   "local_idx": 15,
+   "title": "Zhou Tian Qi-Gathering Technique",
+   "word_count": 1475
+  },
+  "17": {
+   "chunk_idx": 0,
+   "local_idx": 16,
+   "title": "Melaju Penuh Semangat",
+   "word_count": 1596
+  },
+  "18": {
+   "chunk_idx": 0,
+   "local_idx": 17,
+   "title": "Kompetisi Mana",
+   "word_count": 1399
+  },
+  "19": {
+   "chunk_idx": 0,
+   "local_idx": 18,
+   "title": "Persiapan dan Pekerjaan Baru",
+   "word_count": 1385
+  },
+  "20": {
+   "chunk_idx": 0,
+   "local_idx": 19,
+   "title": "Central Tower",
+   "word_count": 1471
+  },
+  "21": {
+   "chunk_idx": 0,
+   "local_idx": 20,
+   "title": "Patroli",
+   "word_count": 1505
+  },
+  "22": {
+   "chunk_idx": 0,
+   "local_idx": 21,
+   "title": "Nilai dan Rahasia",
+   "word_count": 1483
+  },
+  "23": {
+   "chunk_idx": 0,
+   "local_idx": 22,
+   "title": "Celestial Martial Diagram",
+   "word_count": 1427
+  },
+  "24": {
+   "chunk_idx": 0,
+   "local_idx": 23,
+   "title": "Ketakutan dan Hati Dao",
+   "word_count": 1845
+  },
+  "25": {
+   "chunk_idx": 0,
+   "local_idx": 24,
+   "title": "Pencerahan",
+   "word_count": 1459
+  },
+  "26": {
+   "chunk_idx": 0,
+   "local_idx": 25,
+   "title": "Celestial Martial Heart-Forging",
+   "word_count": 1534
+  },
+  "27": {
+   "chunk_idx": 0,
+   "local_idx": 26,
+   "title": "Kontrak",
+   "word_count": 1467
+  },
+  "28": {
+   "chunk_idx": 0,
+   "local_idx": 27,
+   "title": "Pembicaraan",
+   "word_count": 1665
+  },
+  "29": {
+   "chunk_idx": 0,
+   "local_idx": 28,
+   "title": "Akar Spiritual",
+   "word_count": 1452
+  },
+  "30": {
+   "chunk_idx": 0,
+   "local_idx": 29,
+   "title": "Qi Sea",
+   "word_count": 1566
+  },
+  "31": {
+   "chunk_idx": 0,
+   "local_idx": 30,
+   "title": "Pendaftaran Turnamen Hukum dan Ujian Bulanan",
+   "word_count": 1560
+  },
+  "32": {
+   "chunk_idx": 0,
+   "local_idx": 31,
+   "title": "Persiapan Menit Terakhir",
+   "word_count": 1568
+  },
+  "33": {
+   "chunk_idx": 0,
+   "local_idx": 32,
+   "title": "Teknik Dao dan Pertarungan",
+   "word_count": 1693
+  },
+  "34": {
+   "chunk_idx": 0,
+   "local_idx": 33,
+   "title": "Ujian Pertarungan Praktik",
+   "word_count": 1533
+  },
+  "35": {
+   "chunk_idx": 0,
+   "local_idx": 34,
+   "title": "Benturan Tenaga Telapak dan Ujian Hati Dao",
+   "word_count": 1607
+  },
+  "36": {
+   "chunk_idx": 0,
+   "local_idx": 35,
+   "title": "Spiritual Realm",
+   "word_count": 1600
+  },
+  "37": {
+   "chunk_idx": 0,
+   "local_idx": 36,
+   "title": "Mana dan Pendidikan Jasmani",
+   "word_count": 1564
+  },
+  "38": {
+   "chunk_idx": 0,
+   "local_idx": 37,
+   "title": "Ujian Pendidikan Jasmani dan Siasat Wang Hai",
+   "word_count": 1578
+  },
+  "39": {
+   "chunk_idx": 0,
+   "local_idx": 38,
+   "title": "Nilai Diumumkan, Dewa Belajar Terungkap",
+   "word_count": 1504
+  },
+  "40": {
+   "chunk_idx": 0,
+   "local_idx": 39,
+   "title": "Pilihan dan Metode Kultivasi",
+   "word_count": 1629
+  },
+  "41": {
+   "chunk_idx": 0,
+   "local_idx": 40,
+   "title": "Kontrak Kelas A",
+   "word_count": 1608
+  },
+  "42": {
+   "chunk_idx": 0,
+   "local_idx": 41,
+   "title": "Jaring Langit",
+   "word_count": 1529
+  },
+  "43": {
+   "chunk_idx": 0,
+   "local_idx": 42,
+   "title": "Level-10 Zhou Tian Qi-Gathering Technique",
+   "word_count": 2024
+  },
+  "44": {
+   "chunk_idx": 0,
+   "local_idx": 43,
+   "title": "Heart Technique",
+   "word_count": 1935
+  },
+  "45": {
+   "chunk_idx": 0,
+   "local_idx": 44,
+   "title": "Joyful Heart Technique dan Kelas Kilat Turnamen Sihir",
+   "word_count": 1547
+  },
+  "46": {
+   "chunk_idx": 0,
+   "local_idx": 45,
+   "title": "Siasat dan Dimulainya Turnamen Sihir",
+   "word_count": 1665
+  },
+  "47": {
+   "chunk_idx": 0,
+   "local_idx": 46,
+   "title": "Daftar Peserta Turnamen Sihir",
+   "word_count": 1554
+  },
+  "48": {
+   "chunk_idx": 0,
+   "local_idx": 47,
+   "title": "Aliansi dan Ujian Pertama Turnamen Sihir",
+   "word_count": 1607
+  },
+  "49": {
+   "chunk_idx": 0,
+   "local_idx": 48,
+   "title": "Flying Sword",
+   "word_count": 1729
+  },
+  "50": {
+   "chunk_idx": 0,
+   "local_idx": 49,
+   "title": "Purple Cloud Pharmaceuticals",
+   "word_count": 943
+  },
+  "51": {
+   "chunk_idx": 1,
+   "local_idx": 0,
+   "title": "Purple Cloud Pharmaceuticals",
+   "word_count": 963
+  },
+  "52": {
+   "chunk_idx": 1,
+   "local_idx": 1,
+   "title": "Gunung",
+   "word_count": 1561
+  },
+  "53": {
+   "chunk_idx": 1,
+   "local_idx": 2,
+   "title": "Struggle",
+   "word_count": 1164
+  },
+  "54": {
+   "chunk_idx": 1,
+   "local_idx": 3,
+   "title": "Struggle",
+   "word_count": 931
+  },
+  "55": {
+   "chunk_idx": 1,
+   "local_idx": 4,
+   "title": "Top Ten!",
+   "word_count": 893
+  },
+  "56": {
+   "chunk_idx": 1,
+   "local_idx": 5,
+   "title": "Top Ten!",
+   "word_count": 923
+  },
+  "57": {
+   "chunk_idx": 1,
+   "local_idx": 6,
+   "title": "Limitless Cloud Hands",
+   "word_count": 1544
+  },
+  "58": {
+   "chunk_idx": 1,
+   "local_idx": 7,
+   "title": "Upgrades and Adjustments",
+   "word_count": 1497
+  },
+  "59": {
+   "chunk_idx": 1,
+   "local_idx": 8,
+   "title": "Undercurrents Stirring",
+   "word_count": 1785
+  },
+  "60": {
+   "chunk_idx": 1,
+   "local_idx": 9,
+   "title": "The Monthly Exam Ends, Storm Approaches",
+   "word_count": 1850
+  },
+  "61": {
+   "chunk_idx": 1,
+   "local_idx": 10,
+   "title": "Celestial Martial Heart-Forging",
+   "word_count": 1573
+  },
+  "62": {
+   "chunk_idx": 1,
+   "local_idx": 11,
+   "title": "Zhang Yus Decision",
+   "word_count": 1654
+  },
+  "63": {
+   "chunk_idx": 1,
+   "local_idx": 12,
+   "title": "Divine Assistant Examination",
+   "word_count": 1626
+  },
+  "64": {
+   "chunk_idx": 1,
+   "local_idx": 13,
+   "title": "Passing the Assessment, Heading to Songyang",
+   "word_count": 1642
+  },
+  "65": {
+   "chunk_idx": 1,
+   "local_idx": 14,
+   "title": "Upperclassmen",
+   "word_count": 1568
+  },
+  "66": {
+   "chunk_idx": 1,
+   "local_idx": 15,
+   "title": "Aura of Authority",
+   "word_count": 1825
+  },
+  "67": {
+   "chunk_idx": 1,
+   "local_idx": 16,
+   "title": "Strongest Freshman",
+   "word_count": 1439
+  },
+  "68": {
+   "chunk_idx": 1,
+   "local_idx": 17,
+   "title": "The Feathered Tome",
+   "word_count": 1013
+  },
+  "69": {
+   "chunk_idx": 1,
+   "local_idx": 18,
+   "title": "Worship",
+   "word_count": 1023
+  },
+  "70": {
+   "chunk_idx": 1,
+   "local_idx": 19,
+   "title": "Annihilation, Friend",
+   "word_count": 1602
+  },
+  "71": {
+   "chunk_idx": 1,
+   "local_idx": 20,
+   "title": "Change",
+   "word_count": 1817
+  },
+  "72": {
+   "chunk_idx": 1,
+   "local_idx": 21,
+   "title": "Martial Arts Cram School",
+   "word_count": 1552
+  },
+  "73": {
+   "chunk_idx": 1,
+   "local_idx": 22,
+   "title": "Draining the Last Cent",
+   "word_count": 1590
+  },
+  "74": {
+   "chunk_idx": 1,
+   "local_idx": 23,
+   "title": "The Competition Begins",
+   "word_count": 2019
+  },
+  "75": {
+   "chunk_idx": 1,
+   "local_idx": 24,
+   "title": "The Gap and the Score",
+   "word_count": 1890
+  },
+  "76": {
+   "chunk_idx": 1,
+   "local_idx": 25,
+   "title": "Group Division",
+   "word_count": 1501
+  },
+  "77": {
+   "chunk_idx": 1,
+   "local_idx": 26,
+   "title": "Hidden Spirit Root",
+   "word_count": 989
+  },
+  "78": {
+   "chunk_idx": 1,
+   "local_idx": 27,
+   "title": "Concealed Spirit Root",
+   "word_count": 802
+  },
+  "79": {
+   "chunk_idx": 1,
+   "local_idx": 28,
+   "title": "Suppression",
+   "word_count": 1415
+  },
+  "80": {
+   "chunk_idx": 1,
+   "local_idx": 29,
+   "title": "The Quarterfinals",
+   "word_count": 1674
+  },
+  "81": {
+   "chunk_idx": 1,
+   "local_idx": 30,
+   "title": "Blood-Drenched Battle",
+   "word_count": 1630
+  },
+  "82": {
+   "chunk_idx": 1,
+   "local_idx": 31,
+   "title": "Storm and Fury",
+   "word_count": 1803
+  },
+  "83": {
+   "chunk_idx": 1,
+   "local_idx": 32,
+   "title": "Broke, Final Four Fight",
+   "word_count": 1425
+  },
+  "84": {
+   "chunk_idx": 1,
+   "local_idx": 33,
+   "title": "Back-Dragon, Mountain-Toppling Grip",
+   "word_count": 1321
+  },
+  "85": {
+   "chunk_idx": 1,
+   "local_idx": 34,
+   "title": "The Final Two",
+   "word_count": 1637
+  },
+  "86": {
+   "chunk_idx": 1,
+   "local_idx": 35,
+   "title": "The Most Powerful Move",
+   "word_count": 1561
+  },
+  "87": {
+   "chunk_idx": 1,
+   "local_idx": 36,
+   "title": "Champion",
+   "word_count": 1508
+  },
+  "88": {
+   "chunk_idx": 1,
+   "local_idx": 37,
+   "title": "Song Hailong Wants Me as His Coach",
+   "word_count": 2069
+  },
+  "89": {
+   "chunk_idx": 1,
+   "local_idx": 38,
+   "title": "Cultivation Techniques and Development",
+   "word_count": 1573
+  },
+  "90": {
+   "chunk_idx": 1,
+   "local_idx": 39,
+   "title": "Competition Slot",
+   "word_count": 1850
+  },
+  "91": {
+   "chunk_idx": 1,
+   "local_idx": 40,
+   "title": "Level 10, Side Hustle",
+   "word_count": 1573
+  },
+  "92": {
+   "chunk_idx": 1,
+   "local_idx": 41,
+   "title": "Side Hustle and Social Media",
+   "word_count": 1417
+  },
+  "93": {
+   "chunk_idx": 1,
+   "local_idx": 42,
+   "title": "Transplantation",
+   "word_count": 1612
+  },
+  "94": {
+   "chunk_idx": 1,
+   "local_idx": 43,
+   "title": "Competition and Sponsorship",
+   "word_count": 1591
+  },
+  "95": {
+   "chunk_idx": 1,
+   "local_idx": 44,
+   "title": "Filming, Disciplining He Dayou",
+   "word_count": 1440
+  },
+  "96": {
+   "chunk_idx": 1,
+   "local_idx": 45,
+   "title": "Negotiating With the Evil God",
+   "word_count": 1526
+  },
+  "97": {
+   "chunk_idx": 1,
+   "local_idx": 46,
+   "title": "The Dark Tutoring Underground",
+   "word_count": 1465
+  },
+  "98": {
+   "chunk_idx": 1,
+   "local_idx": 47,
+   "title": "The Dark Side of Kunxu",
+   "word_count": 1553
+  },
+  "99": {
+   "chunk_idx": 1,
+   "local_idx": 48,
+   "title": "Quick-Mastery Martial Arts",
+   "word_count": 1397
+  },
+  "100": {
+   "chunk_idx": 1,
+   "local_idx": 49,
+   "title": "The Dark Studies Gang and the Trial Lesson",
+   "word_count": 1597
+  },
+  "101": {
+   "chunk_idx": 2,
+   "local_idx": 0,
+   "title": "Lessons From an Elite High School",
+   "word_count": 1548
+  },
+  "102": {
+   "chunk_idx": 2,
+   "local_idx": 1,
+   "title": "Zhang Yu’s Secret",
+   "word_count": 1587
+  },
+  "103": {
+   "chunk_idx": 2,
+   "local_idx": 2,
+   "title": "Zhang Yus Temptation",
+   "word_count": 1535
+  },
+  "104": {
+   "chunk_idx": 2,
+   "local_idx": 3,
+   "title": "Preparation, Dropping the Class",
+   "word_count": 1485
+  },
+  "105": {
+   "chunk_idx": 2,
+   "local_idx": 4,
+   "title": "What Just Crawled In",
+   "word_count": 1637
+  },
+  "106": {
+   "chunk_idx": 2,
+   "local_idx": 5,
+   "title": "Borrowing Ah-Zhen’s Spirit Root",
+   "word_count": 1445
+  },
+  "107": {
+   "chunk_idx": 2,
+   "local_idx": 6,
+   "title": "Yuzi, I’ve Decided Not to Rent!",
+   "word_count": 1804
+  },
+  "108": {
+   "chunk_idx": 2,
+   "local_idx": 7,
+   "title": "Zhang Yu, Level 4.95",
+   "word_count": 1581
+  },
+  "109": {
+   "chunk_idx": 2,
+   "local_idx": 8,
+   "title": "Body Strength Rankings",
+   "word_count": 1511
+  },
+  "110": {
+   "chunk_idx": 2,
+   "local_idx": 9,
+   "title": "Agility",
+   "word_count": 1596
+  },
+  "111": {
+   "chunk_idx": 2,
+   "local_idx": 10,
+   "title": "Here to Borrow Money Like a Bro",
+   "word_count": 1724
+  },
+  "112": {
+   "chunk_idx": 2,
+   "local_idx": 11,
+   "title": "A Battle of Speed",
+   "word_count": 1470
+  },
+  "113": {
+   "chunk_idx": 2,
+   "local_idx": 12,
+   "title": "Challenging Yu Xinghan",
+   "word_count": 1522
+  },
+  "114": {
+   "chunk_idx": 2,
+   "local_idx": 13,
+   "title": "Victory and Defeat",
+   "word_count": 1491
+  },
+  "115": {
+   "chunk_idx": 2,
+   "local_idx": 14,
+   "title": "Pre-Match Breakthrough, Sky Pillar",
+   "word_count": 1623
+  },
+  "116": {
+   "chunk_idx": 2,
+   "local_idx": 15,
+   "title": "Brewing",
+   "word_count": 1713
+  },
+  "117": {
+   "chunk_idx": 2,
+   "local_idx": 16,
+   "title": "Holding Up the Sky",
+   "word_count": 1678
+  },
+  "118": {
+   "chunk_idx": 2,
+   "local_idx": 17,
+   "title": "The Strongest Power!",
+   "word_count": 1597
+  },
+  "119": {
+   "chunk_idx": 2,
+   "local_idx": 18,
+   "title": "A Peerless Genius",
+   "word_count": 1545
+  },
+  "120": {
+   "chunk_idx": 2,
+   "local_idx": 19,
+   "title": "Spokesperson",
+   "word_count": 1559
+  },
+  "121": {
+   "chunk_idx": 2,
+   "local_idx": 20,
+   "title": "Schedule Overflow",
+   "word_count": 1412
+  },
+  "122": {
+   "chunk_idx": 2,
+   "local_idx": 21,
+   "title": "Sorry, Ah-Zhen (Still Owe 5 Tickets on the Monthly Vote Loan)",
+   "word_count": 1499
+  },
+  "123": {
+   "chunk_idx": 2,
+   "local_idx": 22,
+   "title": "The Foundation License",
+   "word_count": 1752
+  },
+  "124": {
+   "chunk_idx": 2,
+   "local_idx": 23,
+   "title": "The Evil God Reveals Hidden Truths",
+   "word_count": 1602
+  },
+  "125": {
+   "chunk_idx": 2,
+   "local_idx": 24,
+   "title": "The Great Sun Qi Sea",
+   "word_count": 1540
+  },
+  "126": {
+   "chunk_idx": 2,
+   "local_idx": 25,
+   "title": "Teknik, Hunian, Le Mulan",
+   "word_count": 1553
+  },
+  "127": {
+   "chunk_idx": 2,
+   "local_idx": 26,
+   "title": "Celana Compang-camping (Cicilan Bulanan 6)",
+   "word_count": 1341
+  },
+  "128": {
+   "chunk_idx": 2,
+   "local_idx": 27,
+   "title": "Yuzi, Kau Harum Sekali",
+   "word_count": 1531
+  },
+  "129": {
+   "chunk_idx": 2,
+   "local_idx": 28,
+   "title": "Pernapasan Matahari Agung, Tempat Tinggal Beres",
+   "word_count": 1774
+  },
+  "130": {
+   "chunk_idx": 2,
+   "local_idx": 29,
+   "title": "Pertarungan di White Dragon",
+   "word_count": 1425
+  },
+  "131": {
+   "chunk_idx": 2,
+   "local_idx": 30,
+   "title": "Batu Asah, Mountain-Crushing Palm",
+   "word_count": 1416
+  },
+  "132": {
+   "chunk_idx": 2,
+   "local_idx": 31,
+   "title": "Great Sun Level 10, Derita Tak Punya Uang",
+   "word_count": 1517
+  },
+  "133": {
+   "chunk_idx": 2,
+   "local_idx": 32,
+   "title": "Jalur Pasokan New Medicine, Promosi Xianyun",
+   "word_count": 1651
+  },
+  "134": {
+   "chunk_idx": 2,
+   "local_idx": 33,
+   "title": "Mencari Koneksi, Merancang Citra",
+   "word_count": 1548
+  },
+  "135": {
+   "chunk_idx": 2,
+   "local_idx": 34,
+   "title": "Banteng Kurban Tingkat 10, Arus Tersembunyi Bergejolak",
+   "word_count": 1665
+  },
+  "136": {
+   "chunk_idx": 2,
+   "local_idx": 35,
+   "title": "Le dan Bai Bergiliran, Kemajuan Pesat",
+   "word_count": 1512
+  },
+  "137": {
+   "chunk_idx": 2,
+   "local_idx": 36,
+   "title": "Perjuangan untuk Bernapas",
+   "word_count": 1594
+  },
+  "138": {
+   "chunk_idx": 2,
+   "local_idx": 37,
+   "title": "Breeding Facility",
+   "word_count": 1414
+  },
+  "139": {
+   "chunk_idx": 2,
+   "local_idx": 38,
+   "title": "Berakhirnya Ujian Masuk Perguruan Tinggi dan Keberangkatan (Pelunasan Pinjaman Pembiakan 8)",
+   "word_count": 1626
+  },
+  "140": {
+   "chunk_idx": 2,
+   "local_idx": 39,
+   "title": "Perpisahan dengan Zhang Pianpian, Pendaftaran Dimulai",
+   "word_count": 1485
+  },
+  "141": {
+   "chunk_idx": 2,
+   "local_idx": 40,
+   "title": "Reformasi Ujian, Tes Foundation Establishment",
+   "word_count": 1611
+  },
+  "142": {
+   "chunk_idx": 2,
+   "local_idx": 41,
+   "title": "Puncak Kekuatan Siswa SMA",
+   "word_count": 1878
+  },
+  "143": {
+   "chunk_idx": 2,
+   "local_idx": 42,
+   "title": "Beri Dia Sepuluh Orang",
+   "word_count": 2042
+  },
+  "144": {
+   "chunk_idx": 2,
+   "local_idx": 43,
+   "title": "Harga untuk Menyerah",
+   "word_count": 1961
+  },
+  "145": {
+   "chunk_idx": 2,
+   "local_idx": 44,
+   "title": "Zhang Yu, Nilai",
+   "word_count": 1771
+  },
+  "146": {
+   "chunk_idx": 2,
+   "local_idx": 45,
+   "title": "Lakukan, Yuzi! Kerahkan Seluruh Potensi Kita di Jalan Keabadian!",
+   "word_count": 1701
+  },
+  "147": {
+   "chunk_idx": 2,
+   "local_idx": 46,
+   "title": "Perlahan Menjadi Pengkhianat dari Dalam",
+   "word_count": 1737
+  },
+  "148": {
+   "chunk_idx": 2,
+   "local_idx": 47,
+   "title": "Kemajuan Pesat Zhang Yu",
+   "word_count": 1716
+  },
+  "149": {
+   "chunk_idx": 2,
+   "local_idx": 48,
+   "title": "Teknik Pertarungan Sejati",
+   "word_count": 1573
+  },
+  "150": {
+   "chunk_idx": 2,
+   "local_idx": 49,
+   "title": "Mempermalukan Lan Ling",
+   "word_count": 1586
+  },
+  "151": {
+   "chunk_idx": 3,
+   "local_idx": 0,
+   "title": "Pertarungan Melawan Zhou Chechen",
+   "word_count": 1628
+  },
+  "152": {
+   "chunk_idx": 3,
+   "local_idx": 1,
+   "title": "Jaringan Zhang Yu",
+   "word_count": 1587
+  },
+  "153": {
+   "chunk_idx": 3,
+   "local_idx": 2,
+   "title": "Ah-Zhen, Kenapa Perutmu Makin Besar",
+   "word_count": 1526
+  },
+  "154": {
+   "chunk_idx": 3,
+   "local_idx": 3,
+   "title": "Evolusi Pertama Zhen Spirit Root",
+   "word_count": 1590
+  },
+  "155": {
+   "chunk_idx": 3,
+   "local_idx": 4,
+   "title": "Berkultivasi di Spiritual Realm, Poor Alliance Muncul",
+   "word_count": 1512
+  },
+  "156": {
+   "chunk_idx": 3,
+   "local_idx": 5,
+   "title": "Ah-Zhen Membuka Pabrik, Zhang Yu Mendapat Pekerjaan",
+   "word_count": 1592
+  },
+  "157": {
+   "chunk_idx": 3,
+   "local_idx": 6,
+   "title": "Lembu Sejati, Pengorbanan Sejati, True Heart Technique",
+   "word_count": 1695
+  },
+  "158": {
+   "chunk_idx": 3,
+   "local_idx": 7,
+   "title": "Zhang Yu Memulai Ritual",
+   "word_count": 1569
+  },
+  "159": {
+   "chunk_idx": 3,
+   "local_idx": 8,
+   "title": "Mengikuti Babak Pertama Ujian Foundation Establishment",
+   "word_count": 1547
+  },
+  "160": {
+   "chunk_idx": 3,
+   "local_idx": 9,
+   "title": "Zhang Yu yang Misterius",
+   "word_count": 1517
+  },
+  "161": {
+   "chunk_idx": 3,
+   "local_idx": 10,
+   "title": "Panggilan untuk Mengisi Posisi Badut",
+   "word_count": 1658
+  },
+  "162": {
+   "chunk_idx": 3,
+   "local_idx": 11,
+   "title": "Siswa SMA Terkuat",
+   "word_count": 1717
+  },
+  "163": {
+   "chunk_idx": 3,
+   "local_idx": 12,
+   "title": "Zhang Yu yang Tak Terselami",
+   "word_count": 1415
+  },
+  "164": {
+   "chunk_idx": 3,
+   "local_idx": 13,
+   "title": "Kerakusan",
+   "word_count": 1430
+  },
+  "165": {
+   "chunk_idx": 3,
+   "local_idx": 14,
+   "title": "Kehebatan Pencernaan Zhang Yu!",
+   "word_count": 1502
+  },
+  "166": {
+   "chunk_idx": 3,
+   "local_idx": 15,
+   "title": "Menuntaskan Perhitungan dengan Yu Xinghan",
+   "word_count": 1442
+  },
+  "167": {
+   "chunk_idx": 3,
+   "local_idx": 16,
+   "title": "Babak Terakhir, Ujian Bela Diri",
+   "word_count": 1478
+  },
+  "168": {
+   "chunk_idx": 3,
+   "local_idx": 17,
+   "title": "Derita Zhang Yu",
+   "word_count": 1718
+  },
+  "169": {
+   "chunk_idx": 3,
+   "local_idx": 18,
+   "title": "Aku Sudah Menguasainya",
+   "word_count": 1550
+  },
+  "170": {
+   "chunk_idx": 3,
+   "local_idx": 19,
+   "title": "Endless Spring and Autumn Meditation",
+   "word_count": 1499
+  },
+  "171": {
+   "chunk_idx": 3,
+   "local_idx": 20,
+   "title": "Lulus Ujian",
+   "word_count": 1561
+  },
+  "172": {
+   "chunk_idx": 3,
+   "local_idx": 21,
+   "title": "Seleksi Putaran Kedua, Semangat Bertarung Ye Lingxiao",
+   "word_count": 1547
+  },
+  "173": {
+   "chunk_idx": 3,
+   "local_idx": 22,
+   "title": "Alat Produksi Zhang Yu",
+   "word_count": 1554
+  },
+  "174": {
+   "chunk_idx": 3,
+   "local_idx": 23,
+   "title": "Transaksi Sperma",
+   "word_count": 1638
+  },
+  "175": {
+   "chunk_idx": 3,
+   "local_idx": 24,
+   "title": "Zhang Yu Bersusah Payah Mencari Uang",
+   "word_count": 1612
+  },
+  "176": {
+   "chunk_idx": 3,
+   "local_idx": 25,
+   "title": "Awakening Yu Xinghans Potential",
+   "word_count": 1486
+  },
+  "177": {
+   "chunk_idx": 3,
+   "local_idx": 26,
+   "title": "The Hunt Begins",
+   "word_count": 1448
+  },
+  "178": {
+   "chunk_idx": 3,
+   "local_idx": 27,
+   "title": "A Million-Dollar Temptation",
+   "word_count": 1626
+  },
+  "179": {
+   "chunk_idx": 3,
+   "local_idx": 28,
+   "title": "Zhang Yu’s Thunderstrike",
+   "word_count": 1362
+  },
+  "180": {
+   "chunk_idx": 3,
+   "local_idx": 29,
+   "title": "Ambush on the Six Cultivators",
+   "word_count": 1516
+  },
+  "181": {
+   "chunk_idx": 3,
+   "local_idx": 30,
+   "title": "Successfully Hunting the Evil God",
+   "word_count": 1435
+  },
+  "182": {
+   "chunk_idx": 3,
+   "local_idx": 31,
+   "title": "A New Chapter in the Feathered Tome",
+   "word_count": 1393
+  },
+  "183": {
+   "chunk_idx": 3,
+   "local_idx": 32,
+   "title": "Evil God Ascension, Inspectorate Attention",
+   "word_count": 1734
+  },
+  "184": {
+   "chunk_idx": 3,
+   "local_idx": 33,
+   "title": "Zhang Yu Is Questioned",
+   "word_count": 1714
+  },
+  "185": {
+   "chunk_idx": 3,
+   "local_idx": 34,
+   "title": "True Potential, Ritual Possession",
+   "word_count": 1440
+  },
+  "186": {
+   "chunk_idx": 3,
+   "local_idx": 35,
+   "title": "School’s Power Tyrant, Level 10 Spring and Autumn",
+   "word_count": 1491
+  },
+  "187": {
+   "chunk_idx": 3,
+   "local_idx": 36,
+   "title": "The Songyang Elites, Zhang Yu’s Threat",
+   "word_count": 1606
+  },
+  "188": {
+   "chunk_idx": 3,
+   "local_idx": 37,
+   "title": "Layers of Shackles",
+   "word_count": 1872
+  },
+  "189": {
+   "chunk_idx": 3,
+   "local_idx": 38,
+   "title": "Zhang Yu’s Time",
+   "word_count": 1538
+  },
+  "190": {
+   "chunk_idx": 3,
+   "local_idx": 39,
+   "title": "Lurking Claws, Waiting for the Right Moment",
+   "word_count": 1514
+  },
+  "191": {
+   "chunk_idx": 3,
+   "local_idx": 40,
+   "title": "High School Saint Body",
+   "word_count": 1761
+  },
+  "192": {
+   "chunk_idx": 3,
+   "local_idx": 41,
+   "title": "High School Saint Body Complete, Exam Leave Request",
+   "word_count": 1484
+  },
+  "193": {
+   "chunk_idx": 3,
+   "local_idx": 42,
+   "title": "The Second Round of the Foundation Establishment Exam Begins",
+   "word_count": 1503
+  },
+  "194": {
+   "chunk_idx": 3,
+   "local_idx": 43,
+   "title": "Good Students Should Take Their Medicine",
+   "word_count": 1422
+  },
+  "195": {
+   "chunk_idx": 3,
+   "local_idx": 44,
+   "title": "The Three Divine Medications",
+   "word_count": 1427
+  },
+  "196": {
+   "chunk_idx": 3,
+   "local_idx": 45,
+   "title": "Two Pills at Once",
+   "word_count": 1285
+  },
+  "197": {
+   "chunk_idx": 3,
+   "local_idx": 46,
+   "title": "High School Saint Body No-It’s the Qi Refinement Saint Body!",
+   "word_count": 1530
+  },
+  "198": {
+   "chunk_idx": 3,
+   "local_idx": 47,
+   "title": "Exam Suspended",
+   "word_count": 1352
+  },
+  "199": {
+   "chunk_idx": 3,
+   "local_idx": 48,
+   "title": "Medicine First, Then the Blackwater Pillars",
+   "word_count": 1487
+  },
+  "200": {
+   "chunk_idx": 3,
+   "local_idx": 49,
+   "title": "Mutual Destruction",
+   "word_count": 1361
+  },
+  "201": {
+   "chunk_idx": 4,
+   "local_idx": 0,
+   "title": "Kondisi Kultivasi Terbaik bagi Zhang Yu",
+   "word_count": 1576
+  },
+  "202": {
+   "chunk_idx": 4,
+   "local_idx": 1,
+   "title": "Tubuh Siswa SMA Paling Sempurna",
+   "word_count": 1509
+  },
+  "203": {
+   "chunk_idx": 4,
+   "local_idx": 2,
+   "title": "Babak Kedua Ujian Foundation Establishment Berakhir",
+   "word_count": 1502
+  },
+  "204": {
+   "chunk_idx": 4,
+   "local_idx": 3,
+   "title": "Strategi Zhang Yu dan Kebenaran Tersembunyi di Balik Para Dewa Ortodoks",
+   "word_count": 1596
+  },
+  "205": {
+   "chunk_idx": 4,
+   "local_idx": 4,
+   "title": "Dewa Kekayaan Nomor Satu, Gelar Universitas Nomor Dua",
+   "word_count": 1570
+  },
+  "206": {
+   "chunk_idx": 4,
+   "local_idx": 5,
+   "title": "Permohonan An’an, Rencana Zhang Yu",
+   "word_count": 1403
+  },
+  "207": {
+   "chunk_idx": 4,
+   "local_idx": 6,
+   "title": "Zhang Yu Disergap",
+   "word_count": 1369
+  },
+  "208": {
+   "chunk_idx": 4,
+   "local_idx": 7,
+   "title": "Thunderclap Sigil, Persenjataan Kelas Militer",
+   "word_count": 1444
+  },
+  "209": {
+   "chunk_idx": 4,
+   "local_idx": 8,
+   "title": "Menginterogasi Zhang Yu, Para Dewa Kebenaran Menyapu Bersih",
+   "word_count": 1353
+  },
+  "210": {
+   "chunk_idx": 4,
+   "local_idx": 9,
+   "title": "Menyegel Wanxing Group",
+   "word_count": 1599
+  },
+  "211": {
+   "chunk_idx": 4,
+   "local_idx": 10,
+   "title": "Zhang Yu di Ruang Mediasi",
+   "word_count": 1671
+  },
+  "212": {
+   "chunk_idx": 4,
+   "local_idx": 11,
+   "title": "Keuntungan Besar Zhang Yu",
+   "word_count": 1487
+  },
+  "213": {
+   "chunk_idx": 4,
+   "local_idx": 12,
+   "title": "Bahaya Tersembunyi, Bimbingan Belajar Gelap",
+   "word_count": 2044
+  },
+  "214": {
+   "chunk_idx": 4,
+   "local_idx": 13,
+   "title": "Ceruk Paling Menguntungkan di Dunia Bimbingan Belajar Gelap",
+   "word_count": 1468
+  },
+  "215": {
+   "chunk_idx": 4,
+   "local_idx": 14,
+   "title": "Terobosan Mendadak Zhang Yu dan Kelas Uji Coba Premium",
+   "word_count": 1589
+  },
+  "216": {
+   "chunk_idx": 4,
+   "local_idx": 15,
+   "title": "Sampah Tak Berguna yang Bahkan Tak Pernah Kuliah",
+   "word_count": 1664
+  },
+  "217": {
+   "chunk_idx": 4,
+   "local_idx": 16,
+   "title": "Begitulah Rasanya",
+   "word_count": 1655
+  },
+  "218": {
+   "chunk_idx": 4,
+   "local_idx": 17,
+   "title": "Meledakkan Pemakaman",
+   "word_count": 1480
+  },
+  "219": {
+   "chunk_idx": 4,
+   "local_idx": 18,
+   "title": "Martial Saint Embryo Terbentuk, Ujian Kian Dekat",
+   "word_count": 1445
+  },
+  "220": {
+   "chunk_idx": 4,
+   "local_idx": 19,
+   "title": "Kekacauan di Songyang",
+   "word_count": 1517
+  },
+  "221": {
+   "chunk_idx": 4,
+   "local_idx": 20,
+   "title": "Martial Saint Embryo Mencapai Penyempurnaan Kecil, Berangkat Mengikuti Ujian",
+   "word_count": 1567
+  },
+  "222": {
+   "chunk_idx": 4,
+   "local_idx": 21,
+   "title": "Ujian Foundation Establishment yang Dipadati Penonton",
+   "word_count": 1482
+  },
+  "223": {
+   "chunk_idx": 4,
+   "local_idx": 22,
+   "title": "Divine Spirit Root",
+   "word_count": 1608
+  },
+  "224": {
+   "chunk_idx": 4,
+   "local_idx": 23,
+   "title": "Keluaran Daya Divine Spirit Root",
+   "word_count": 1452
+  },
+  "225": {
+   "chunk_idx": 4,
+   "local_idx": 24,
+   "title": "Pertarungan Melawan Ye Lingxiao",
+   "word_count": 1315
+  },
+  "226": {
+   "chunk_idx": 4,
+   "local_idx": 25,
+   "title": "Menang atau Kalah",
+   "word_count": 1551
+  },
+  "227": {
+   "chunk_idx": 4,
+   "local_idx": 26,
+   "title": "Cangkang Dharma Tingkat Pelatihan",
+   "word_count": 1557
+  },
+  "228": {
+   "chunk_idx": 4,
+   "local_idx": 27,
+   "title": "Beban Cangkang Dharma",
+   "word_count": 1542
+  },
+  "229": {
+   "chunk_idx": 4,
+   "local_idx": 28,
+   "title": "Kemenangan Ditentukan dalam Ujian Ketiga",
+   "word_count": 1544
+  },
+  "230": {
+   "chunk_idx": 4,
+   "local_idx": 29,
+   "title": "Ujian Fisik Ketiga",
+   "word_count": 1511
+  }
+ }
+}
