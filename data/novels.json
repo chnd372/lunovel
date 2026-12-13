@@ -553,5 +553,36 @@
     "created_at": "2026-12-12T00:00:00Z",
     "updated_at": "2026-12-12T00:00:00Z",
     "total_chapters": 230
+  },
+  {
+    "id": "the-quest-for-immortality",
+    "slug": "the-quest-for-immortality",
+    "title": "The Quest for Immortality",
+    "alt_titles": [
+      "Immortality Through Formations",
+      "阵问长生"
+    ],
+    "author": "观虚 (Observing the Emptiness)",
+    "status": "ongoing",
+    "type": "Web Novel",
+    "language": "id",
+    "original_language": "Chinese",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Martial Arts",
+      "Mystery",
+      "Xianxia"
+    ],
+    "description": "Pengadilan Dao telah menguasai dunia kultivator selama lebih dari dua puluh ribu tahun. Keluarga-keluarga bangsawan mempertahankan hierarki yang ketat, membuat kehidupan menjadi sulit bagi para kultivator independen.\n\nPada usia sepuluh tahun, Mo Hua—yang berasal dari kalangan kultivator independen—mengalami kesulitan dalam perjalanan kultivasinya. Keadaan berubah ketika sebuah prasasti Dao muncul di dalam benaknya.\n\nPrasasti tersebut rusak dan penuh misteri, namun mampu meningkatkan kesadaran spiritual serta membantu dalam memahami formasi-formasi mistis.\n\nMo Hua berencana memanfaatkan prasasti ini untuk mengembangkan kesadaran spiritual tingkat tinggi, mempelajari rahasia formasi surgawi, dan menempuh jalan menuju keabadian sejati. Tujuannya bukan sekadar mengubah nasibnya sendiri, melainkan juga nasib seluruh kultivator dari kalangan bawah di seluruh dunia.\n\nJalan menuju kebesaran dimulai dari langkah-langkah terkecil, dan perjalanan menuju keabadian adalah sebuah proses yang panjang serta penuh tantangan.\n\nMenembus kabut tebal dan medan yang berbahaya, melewati kengerian dan kekacauan di mana iblis menari dengan liar, ia harus menanam benih pencarian spiritualnya, bertahan dari ujian yang paling mematikan, dan membuktikan kemampuannya di setiap langkah yang penuh bahaya…\n\nDalam tatanan agung surga—di mana alam semesta menjadi papan permainan dan seluruh makhluk hidup adalah bidaknya—permainan strategis antara hidup dan mati pun dimulai, membentuk takdir melalui setiap langkah yang rumit…",
+    "rating": 8.0,
+    "release_year": 2023,
+    "cover": "/covers/the-quest-for-immortality.jpg",
+    "created_at": "2026-12-13T00:00:00Z",
+    "updated_at": "2026-12-13T00:00:00Z",
+    "total_chapters": 150
   }
 ]
