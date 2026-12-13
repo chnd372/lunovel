@@ -1,7 +1,7 @@
 {
  "novel_id": "the-quest-for-immortality",
- "total_chapters": 150,
- "chunks": 3,
+ "total_chapters": 600,
+ "chunks": 12,
  "chunk_size": 50,
  "chapter_map": {
   "1": {
@@ -903,6 +903,2706 @@
    "local_idx": 49,
    "title": "Tambang Spirit Stone",
    "word_count": 1271
+  },
+  "151": {
+   "chunk_idx": 3,
+   "local_idx": 0,
+   "title": "Menyisir Gunung",
+   "word_count": 1191
+  },
+  "152": {
+   "chunk_idx": 3,
+   "local_idx": 1,
+   "title": "Mencari Peluang",
+   "word_count": 1157
+  },
+  "153": {
+   "chunk_idx": 3,
+   "local_idx": 2,
+   "title": "Mediasi",
+   "word_count": 1322
+  },
+  "154": {
+   "chunk_idx": 3,
+   "local_idx": 3,
+   "title": "Pertempuran Pertama",
+   "word_count": 1466
+  },
+  "155": {
+   "chunk_idx": 3,
+   "local_idx": 4,
+   "title": "Spirit Stone",
+   "word_count": 1322
+  },
+  "156": {
+   "chunk_idx": 3,
+   "local_idx": 5,
+   "title": "Earth Fire Array",
+   "word_count": 1386
+  },
+  "157": {
+   "chunk_idx": 3,
+   "local_idx": 6,
+   "title": "Serangan",
+   "word_count": 1276
+  },
+  "158": {
+   "chunk_idx": 3,
+   "local_idx": 7,
+   "title": "Serangan Terbuka",
+   "word_count": 1236
+  },
+  "159": {
+   "chunk_idx": 3,
+   "local_idx": 8,
+   "title": "Qian Zhongxuan",
+   "word_count": 1237
+  },
+  "160": {
+   "chunk_idx": 3,
+   "local_idx": 9,
+   "title": "Kultivator Spiritual",
+   "word_count": 1314
+  },
+  "161": {
+   "chunk_idx": 3,
+   "local_idx": 10,
+   "title": "Cepat dan Tepat",
+   "word_count": 1289
+  },
+  "162": {
+   "chunk_idx": 3,
+   "local_idx": 11,
+   "title": "Iron Armor",
+   "word_count": 1261
+  },
+  "163": {
+   "chunk_idx": 3,
+   "local_idx": 12,
+   "title": "Penyembunyian",
+   "word_count": 1233
+  },
+  "164": {
+   "chunk_idx": 3,
+   "local_idx": 13,
+   "title": "Fireball Technique",
+   "word_count": 1251
+  },
+  "165": {
+   "chunk_idx": 3,
+   "local_idx": 14,
+   "title": "Siapa Pelakunya",
+   "word_count": 1221
+  },
+  "166": {
+   "chunk_idx": 3,
+   "local_idx": 15,
+   "title": "Qian Hong",
+   "word_count": 1321
+  },
+  "167": {
+   "chunk_idx": 3,
+   "local_idx": 16,
+   "title": "Earth Stone Array",
+   "word_count": 1249
+  },
+  "168": {
+   "chunk_idx": 3,
+   "local_idx": 17,
+   "title": "Earth-Wood Composite Array",
+   "word_count": 1405
+  },
+  "169": {
+   "chunk_idx": 3,
+   "local_idx": 18,
+   "title": "Menutup Gua",
+   "word_count": 1237
+  },
+  "170": {
+   "chunk_idx": 3,
+   "local_idx": 19,
+   "title": "Terowongan Tambang",
+   "word_count": 1223
+  },
+  "171": {
+   "chunk_idx": 3,
+   "local_idx": 20,
+   "title": "Melarikan Diri",
+   "word_count": 1214
+  },
+  "172": {
+   "chunk_idx": 3,
+   "local_idx": 21,
+   "title": "Penjaga Barisan Belakang",
+   "word_count": 1326
+  },
+  "173": {
+   "chunk_idx": 3,
+   "local_idx": 22,
+   "title": "Penghalang Jalan",
+   "word_count": 1190
+  },
+  "174": {
+   "chunk_idx": 3,
+   "local_idx": 23,
+   "title": "Meloloskan Diri",
+   "word_count": 1224
+  },
+  "175": {
+   "chunk_idx": 3,
+   "local_idx": 24,
+   "title": "Pulang",
+   "word_count": 1254
+  },
+  "176": {
+   "chunk_idx": 3,
+   "local_idx": 25,
+   "title": "Meraih Kekayaan",
+   "word_count": 1440
+  },
+  "177": {
+   "chunk_idx": 3,
+   "local_idx": 26,
+   "title": "Pendirian",
+   "word_count": 1209
+  },
+  "178": {
+   "chunk_idx": 3,
+   "local_idx": 27,
+   "title": "Batas",
+   "word_count": 1193
+  },
+  "179": {
+   "chunk_idx": 3,
+   "local_idx": 28,
+   "title": "Tuan Ban",
+   "word_count": 1242
+  },
+  "180": {
+   "chunk_idx": 3,
+   "local_idx": 29,
+   "title": "Ahli Bangunan",
+   "word_count": 1233
+  },
+  "181": {
+   "chunk_idx": 3,
+   "local_idx": 30,
+   "title": "Ahli Formasi",
+   "word_count": 1243
+  },
+  "182": {
+   "chunk_idx": 3,
+   "local_idx": 31,
+   "title": "Formasi Bangunan",
+   "word_count": 1195
+  },
+  "183": {
+   "chunk_idx": 3,
+   "local_idx": 32,
+   "title": "Kemajuan",
+   "word_count": 1235
+  },
+  "184": {
+   "chunk_idx": 3,
+   "local_idx": 33,
+   "title": "Tuan Qian",
+   "word_count": 1205
+  },
+  "185": {
+   "chunk_idx": 3,
+   "local_idx": 34,
+   "title": "Membuat Onar",
+   "word_count": 1225
+  },
+  "186": {
+   "chunk_idx": 3,
+   "local_idx": 35,
+   "title": "Sebuah Solusi",
+   "word_count": 1299
+  },
+  "187": {
+   "chunk_idx": 3,
+   "local_idx": 36,
+   "title": "Kekacauan Malam",
+   "word_count": 1207
+  },
+  "188": {
+   "chunk_idx": 3,
+   "local_idx": 37,
+   "title": "Menangkap Ahli Formasi",
+   "word_count": 1227
+  },
+  "189": {
+   "chunk_idx": 3,
+   "local_idx": 38,
+   "title": "Kekhawatiran",
+   "word_count": 1259
+  },
+  "190": {
+   "chunk_idx": 3,
+   "local_idx": 39,
+   "title": "Rampung",
+   "word_count": 1129
+  },
+  "191": {
+   "chunk_idx": 3,
+   "local_idx": 40,
+   "title": "Prediksi",
+   "word_count": 1314
+  },
+  "192": {
+   "chunk_idx": 3,
+   "local_idx": 41,
+   "title": "Undangan",
+   "word_count": 1094
+  },
+  "193": {
+   "chunk_idx": 3,
+   "local_idx": 42,
+   "title": "Tingkatan Penempaan",
+   "word_count": 1231
+  },
+  "194": {
+   "chunk_idx": 3,
+   "local_idx": 43,
+   "title": "Jimat",
+   "word_count": 1151
+  },
+  "195": {
+   "chunk_idx": 3,
+   "local_idx": 44,
+   "title": "Api Pelebur Tingkat Satu",
+   "word_count": 1306
+  },
+  "196": {
+   "chunk_idx": 3,
+   "local_idx": 45,
+   "title": "Large Furnace",
+   "word_count": 1140
+  },
+  "197": {
+   "chunk_idx": 3,
+   "local_idx": 46,
+   "title": "Kebijaksanaan",
+   "word_count": 1274
+  },
+  "198": {
+   "chunk_idx": 3,
+   "local_idx": 47,
+   "title": "Ketidakadilan",
+   "word_count": 1354
+  },
+  "199": {
+   "chunk_idx": 3,
+   "local_idx": 48,
+   "title": "Prinsip Formasi",
+   "word_count": 1212
+  },
+  "200": {
+   "chunk_idx": 3,
+   "local_idx": 49,
+   "title": "Molten Fire Composite Array",
+   "word_count": 1140
+  },
+  "201": {
+   "chunk_idx": 4,
+   "local_idx": 0,
+   "title": "Api Tungku",
+   "word_count": 1216
+  },
+  "202": {
+   "chunk_idx": 4,
+   "local_idx": 1,
+   "title": "Industri Kultivasi",
+   "word_count": 1248
+  },
+  "203": {
+   "chunk_idx": 4,
+   "local_idx": 2,
+   "title": "Kelinci Licik",
+   "word_count": 1241
+  },
+  "204": {
+   "chunk_idx": 4,
+   "local_idx": 3,
+   "title": "Identitas",
+   "word_count": 1242
+  },
+  "205": {
+   "chunk_idx": 4,
+   "local_idx": 4,
+   "title": "Pill Furnace",
+   "word_count": 1159
+  },
+  "206": {
+   "chunk_idx": 4,
+   "local_idx": 5,
+   "title": "Alchemical Jade",
+   "word_count": 1238
+  },
+  "207": {
+   "chunk_idx": 4,
+   "local_idx": 6,
+   "title": "Dugaan",
+   "word_count": 1216
+  },
+  "208": {
+   "chunk_idx": 4,
+   "local_idx": 7,
+   "title": "Mengenal Cita Rasa",
+   "word_count": 1297
+  },
+  "209": {
+   "chunk_idx": 4,
+   "local_idx": 8,
+   "title": "Tuan Luo",
+   "word_count": 1306
+  },
+  "210": {
+   "chunk_idx": 4,
+   "local_idx": 9,
+   "title": "Identitas",
+   "word_count": 1229
+  },
+  "211": {
+   "chunk_idx": 4,
+   "local_idx": 10,
+   "title": "Penyergapan",
+   "word_count": 1354
+  },
+  "212": {
+   "chunk_idx": 4,
+   "local_idx": 11,
+   "title": "Pertemuan",
+   "word_count": 1154
+  },
+  "213": {
+   "chunk_idx": 4,
+   "local_idx": 12,
+   "title": "Penyesalan",
+   "word_count": 1310
+  },
+  "214": {
+   "chunk_idx": 4,
+   "local_idx": 13,
+   "title": "Perundingan",
+   "word_count": 1274
+  },
+  "215": {
+   "chunk_idx": 4,
+   "local_idx": 14,
+   "title": "Pengawas",
+   "word_count": 1213
+  },
+  "216": {
+   "chunk_idx": 4,
+   "local_idx": 15,
+   "title": "Sang Leluhur",
+   "word_count": 1328
+  },
+  "217": {
+   "chunk_idx": 4,
+   "local_idx": 16,
+   "title": "Rumah Makan",
+   "word_count": 2323
+  },
+  "218": {
+   "chunk_idx": 4,
+   "local_idx": 17,
+   "title": "Kemakmuran",
+   "word_count": 1485
+  },
+  "219": {
+   "chunk_idx": 4,
+   "local_idx": 18,
+   "title": "Hadiah Tahun Baru",
+   "word_count": 1207
+  },
+  "220": {
+   "chunk_idx": 4,
+   "local_idx": 19,
+   "title": "Bertukar Hadiah",
+   "word_count": 1313
+  },
+  "221": {
+   "chunk_idx": 4,
+   "local_idx": 20,
+   "title": "Kediaman Luo",
+   "word_count": 1185
+  },
+  "222": {
+   "chunk_idx": 4,
+   "local_idx": 21,
+   "title": "Patroli",
+   "word_count": 1228
+  },
+  "223": {
+   "chunk_idx": 4,
+   "local_idx": 22,
+   "title": "Kunjungan",
+   "word_count": 1206
+  },
+  "224": {
+   "chunk_idx": 4,
+   "local_idx": 23,
+   "title": "Asap Seribu Rumah",
+   "word_count": 1569
+  },
+  "225": {
+   "chunk_idx": 4,
+   "local_idx": 24,
+   "title": "Hati Dao",
+   "word_count": 1309
+  },
+  "226": {
+   "chunk_idx": 4,
+   "local_idx": 25,
+   "title": "Lapisan Ketujuh",
+   "word_count": 1236
+  },
+  "227": {
+   "chunk_idx": 4,
+   "local_idx": 26,
+   "title": "Indra Spiritual Tingkat Pembangunan Fondasi",
+   "word_count": 1231
+  },
+  "228": {
+   "chunk_idx": 4,
+   "local_idx": 27,
+   "title": "Mengurai Formasi",
+   "word_count": 1416
+  },
+  "229": {
+   "chunk_idx": 4,
+   "local_idx": 28,
+   "title": "Movement Technique",
+   "word_count": 1443
+  },
+  "230": {
+   "chunk_idx": 4,
+   "local_idx": 29,
+   "title": "Inner Mountain",
+   "word_count": 1240
+  },
+  "231": {
+   "chunk_idx": 4,
+   "local_idx": 30,
+   "title": "Iblis Domba",
+   "word_count": 1220
+  },
+  "232": {
+   "chunk_idx": 4,
+   "local_idx": 31,
+   "title": "Perburuan",
+   "word_count": 1337
+  },
+  "233": {
+   "chunk_idx": 4,
+   "local_idx": 32,
+   "title": "Kemakmuran",
+   "word_count": 1352
+  },
+  "234": {
+   "chunk_idx": 4,
+   "local_idx": 33,
+   "title": "Menyelamatkan Nyawa",
+   "word_count": 1333
+  },
+  "235": {
+   "chunk_idx": 4,
+   "local_idx": 34,
+   "title": "Kenalan Lama",
+   "word_count": 1217
+  },
+  "236": {
+   "chunk_idx": 4,
+   "local_idx": 35,
+   "title": "Penindasan",
+   "word_count": 1262
+  },
+  "237": {
+   "chunk_idx": 4,
+   "local_idx": 36,
+   "title": "Yu Chengwu",
+   "word_count": 1202
+  },
+  "238": {
+   "chunk_idx": 4,
+   "local_idx": 37,
+   "title": "Menetap",
+   "word_count": 1300
+  },
+  "239": {
+   "chunk_idx": 4,
+   "local_idx": 38,
+   "title": "Thousand-Jin Rod",
+   "word_count": 1306
+  },
+  "240": {
+   "chunk_idx": 4,
+   "local_idx": 39,
+   "title": "Jurus",
+   "word_count": 1325
+  },
+  "241": {
+   "chunk_idx": 4,
+   "local_idx": 40,
+   "title": "Menghadapi Bahaya",
+   "word_count": 1113
+  },
+  "242": {
+   "chunk_idx": 4,
+   "local_idx": 41,
+   "title": "Flame Talisman",
+   "word_count": 1266
+  },
+  "243": {
+   "chunk_idx": 4,
+   "local_idx": 42,
+   "title": "Terasa Akrab",
+   "word_count": 1319
+  },
+  "244": {
+   "chunk_idx": 4,
+   "local_idx": 43,
+   "title": "Mengulur Waktu",
+   "word_count": 1353
+  },
+  "245": {
+   "chunk_idx": 4,
+   "local_idx": 44,
+   "title": "Kembali",
+   "word_count": 1533
+  },
+  "246": {
+   "chunk_idx": 4,
+   "local_idx": 45,
+   "title": "Penyergapan",
+   "word_count": 1297
+  },
+  "247": {
+   "chunk_idx": 4,
+   "local_idx": 46,
+   "title": "Interogasi",
+   "word_count": 1183
+  },
+  "248": {
+   "chunk_idx": 4,
+   "local_idx": 47,
+   "title": "Water Prison Technique",
+   "word_count": 1387
+  },
+  "249": {
+   "chunk_idx": 4,
+   "local_idx": 48,
+   "title": "Mantra",
+   "word_count": 1357
+  },
+  "250": {
+   "chunk_idx": 4,
+   "local_idx": 49,
+   "title": "Nasi Bambu",
+   "word_count": 1324
+  },
+  "251": {
+   "chunk_idx": 5,
+   "local_idx": 0,
+   "title": "Kong Sheng",
+   "word_count": 1364
+  },
+  "252": {
+   "chunk_idx": 5,
+   "local_idx": 1,
+   "title": "Lu Hui",
+   "word_count": 1706
+  },
+  "253": {
+   "chunk_idx": 5,
+   "local_idx": 2,
+   "title": "Pengejaran",
+   "word_count": 1171
+  },
+  "254": {
+   "chunk_idx": 5,
+   "local_idx": 3,
+   "title": "Pengepungan",
+   "word_count": 1375
+  },
+  "255": {
+   "chunk_idx": 5,
+   "local_idx": 4,
+   "title": "Terperangkap",
+   "word_count": 1194
+  },
+  "256": {
+   "chunk_idx": 5,
+   "local_idx": 5,
+   "title": "Siasat",
+   "word_count": 1090
+  },
+  "257": {
+   "chunk_idx": 5,
+   "local_idx": 6,
+   "title": "Blood Grass",
+   "word_count": 1315
+  },
+  "258": {
+   "chunk_idx": 5,
+   "local_idx": 7,
+   "title": "Pembunuhan dengan Jebakan",
+   "word_count": 1285
+  },
+  "259": {
+   "chunk_idx": 5,
+   "local_idx": 8,
+   "title": "Penjelasan",
+   "word_count": 1207
+  },
+  "260": {
+   "chunk_idx": 5,
+   "local_idx": 9,
+   "title": "Gua",
+   "word_count": 1167
+  },
+  "261": {
+   "chunk_idx": 5,
+   "local_idx": 10,
+   "title": "Peta",
+   "word_count": 1311
+  },
+  "262": {
+   "chunk_idx": 5,
+   "local_idx": 11,
+   "title": "Petunjuk",
+   "word_count": 1170
+  },
+  "263": {
+   "chunk_idx": 5,
+   "local_idx": 12,
+   "title": "Lencana",
+   "word_count": 1336
+  },
+  "264": {
+   "chunk_idx": 5,
+   "local_idx": 13,
+   "title": "Concealment Array",
+   "word_count": 1464
+  },
+  "265": {
+   "chunk_idx": 5,
+   "local_idx": 14,
+   "title": "Kejadian Aneh",
+   "word_count": 1265
+  },
+  "266": {
+   "chunk_idx": 5,
+   "local_idx": 15,
+   "title": "Deep Mountain",
+   "word_count": 1426
+  },
+  "267": {
+   "chunk_idx": 5,
+   "local_idx": 16,
+   "title": "Tebing",
+   "word_count": 1247
+  },
+  "268": {
+   "chunk_idx": 5,
+   "local_idx": 17,
+   "title": "Pembalikan Spiritual",
+   "word_count": 1239
+  },
+  "269": {
+   "chunk_idx": 5,
+   "local_idx": 18,
+   "title": "Penyembunyian",
+   "word_count": 1313
+  },
+  "270": {
+   "chunk_idx": 5,
+   "local_idx": 19,
+   "title": "Penemuan",
+   "word_count": 1220
+  },
+  "271": {
+   "chunk_idx": 5,
+   "local_idx": 20,
+   "title": "Jalur di Antara Tebing",
+   "word_count": 1288
+  },
+  "272": {
+   "chunk_idx": 5,
+   "local_idx": 21,
+   "title": "Bertanya Arah",
+   "word_count": 1659
+  },
+  "273": {
+   "chunk_idx": 5,
+   "local_idx": 22,
+   "title": "Black Mountain Fortress",
+   "word_count": 1423
+  },
+  "274": {
+   "chunk_idx": 5,
+   "local_idx": 23,
+   "title": "Di Dalam Benteng",
+   "word_count": 1369
+  },
+  "275": {
+   "chunk_idx": 5,
+   "local_idx": 24,
+   "title": "Visualisasi",
+   "word_count": 1689
+  },
+  "276": {
+   "chunk_idx": 5,
+   "local_idx": 25,
+   "title": "Sang Pemimpin",
+   "word_count": 1390
+  },
+  "277": {
+   "chunk_idx": 5,
+   "local_idx": 26,
+   "title": "Budak Spiritual",
+   "word_count": 1332
+  },
+  "278": {
+   "chunk_idx": 5,
+   "local_idx": 27,
+   "title": "Tuan Muda Kong",
+   "word_count": 1338
+  },
+  "279": {
+   "chunk_idx": 5,
+   "local_idx": 28,
+   "title": "Siluman Harimau",
+   "word_count": 1093
+  },
+  "280": {
+   "chunk_idx": 5,
+   "local_idx": 29,
+   "title": "Kenalan Lama",
+   "word_count": 1435
+  },
+  "281": {
+   "chunk_idx": 5,
+   "local_idx": 30,
+   "title": "Murka",
+   "word_count": 1510
+  },
+  "282": {
+   "chunk_idx": 5,
+   "local_idx": 31,
+   "title": "Reaksi Berantai",
+   "word_count": 1309
+  },
+  "283": {
+   "chunk_idx": 5,
+   "local_idx": 32,
+   "title": "Memberi Makan Babi",
+   "word_count": 1424
+  },
+  "284": {
+   "chunk_idx": 5,
+   "local_idx": 33,
+   "title": "Ruang Pil",
+   "word_count": 1594
+  },
+  "285": {
+   "chunk_idx": 5,
+   "local_idx": 34,
+   "title": "Visualization Diagram",
+   "word_count": 1815
+  },
+  "286": {
+   "chunk_idx": 5,
+   "local_idx": 35,
+   "title": "Iblis Berwajah Biru",
+   "word_count": 1529
+  },
+  "287": {
+   "chunk_idx": 5,
+   "local_idx": 36,
+   "title": "Dilahap",
+   "word_count": 1375
+  },
+  "288": {
+   "chunk_idx": 5,
+   "local_idx": 37,
+   "title": "Kesadaran Spiritual Tingkat Pembangunan Fondasi",
+   "word_count": 1411
+  },
+  "289": {
+   "chunk_idx": 5,
+   "local_idx": 38,
+   "title": "Meninggalkan Benteng",
+   "word_count": 1580
+  },
+  "290": {
+   "chunk_idx": 5,
+   "local_idx": 39,
+   "title": "Menuntaskan Urusan",
+   "word_count": 1414
+  },
+  "291": {
+   "chunk_idx": 5,
+   "local_idx": 40,
+   "title": "Kekhawatiran",
+   "word_count": 1218
+  },
+  "292": {
+   "chunk_idx": 5,
+   "local_idx": 41,
+   "title": "Perolehan dan Kehilangan",
+   "word_count": 1360
+  },
+  "293": {
+   "chunk_idx": 5,
+   "local_idx": 42,
+   "title": "Informasi Intelijen",
+   "word_count": 1637
+  },
+  "294": {
+   "chunk_idx": 5,
+   "local_idx": 43,
+   "title": "Panjang Umur",
+   "word_count": 1236
+  },
+  "295": {
+   "chunk_idx": 5,
+   "local_idx": 44,
+   "title": "Tak Terselami",
+   "word_count": 1616
+  },
+  "296": {
+   "chunk_idx": 5,
+   "local_idx": 45,
+   "title": "Pikiran Jahat",
+   "word_count": 1310
+  },
+  "297": {
+   "chunk_idx": 5,
+   "local_idx": 46,
+   "title": "Visualization Diagram",
+   "word_count": 1680
+  },
+  "298": {
+   "chunk_idx": 5,
+   "local_idx": 47,
+   "title": "Membuktikan Dao dengan Kesadaran Spiritual",
+   "word_count": 1307
+  },
+  "299": {
+   "chunk_idx": 5,
+   "local_idx": 48,
+   "title": "Tetap Setia pada Jati Diri",
+   "word_count": 1430
+  },
+  "300": {
+   "chunk_idx": 5,
+   "local_idx": 49,
+   "title": "Iblis",
+   "word_count": 1329
+  },
+  "301": {
+   "chunk_idx": 6,
+   "local_idx": 0,
+   "title": "Berat Berpisah",
+   "word_count": 1777
+  },
+  "302": {
+   "chunk_idx": 6,
+   "local_idx": 1,
+   "title": "Perkembangan",
+   "word_count": 1234
+  },
+  "303": {
+   "chunk_idx": 6,
+   "local_idx": 2,
+   "title": "Menemui Dao Soldier",
+   "word_count": 1339
+  },
+  "304": {
+   "chunk_idx": 6,
+   "local_idx": 3,
+   "title": "Komandan Yang",
+   "word_count": 1311
+  },
+  "305": {
+   "chunk_idx": 6,
+   "local_idx": 4,
+   "title": "Pasukan Tangguh",
+   "word_count": 1665
+  },
+  "306": {
+   "chunk_idx": 6,
+   "local_idx": 5,
+   "title": "Misty Forest",
+   "word_count": 1303
+  },
+  "307": {
+   "chunk_idx": 6,
+   "local_idx": 6,
+   "title": "Undangan",
+   "word_count": 1541
+  },
+  "308": {
+   "chunk_idx": 6,
+   "local_idx": 7,
+   "title": "Pemusnahan",
+   "word_count": 1272
+  },
+  "309": {
+   "chunk_idx": 6,
+   "local_idx": 8,
+   "title": "Kabut Kecurigaan",
+   "word_count": 1715
+  },
+  "310": {
+   "chunk_idx": 6,
+   "local_idx": 9,
+   "title": "Fireball Technique Manual",
+   "word_count": 1566
+  },
+  "311": {
+   "chunk_idx": 6,
+   "local_idx": 10,
+   "title": "Dao Langit",
+   "word_count": 1411
+  },
+  "312": {
+   "chunk_idx": 6,
+   "local_idx": 11,
+   "title": "Perhitungan",
+   "word_count": 1393
+  },
+  "313": {
+   "chunk_idx": 6,
+   "local_idx": 12,
+   "title": "Peristiwa Membahagiakan",
+   "word_count": 1634
+  },
+  "314": {
+   "chunk_idx": 6,
+   "local_idx": 13,
+   "title": "Berkah",
+   "word_count": 1419
+  },
+  "315": {
+   "chunk_idx": 6,
+   "local_idx": 14,
+   "title": "Keruntuhan",
+   "word_count": 1462
+  },
+  "316": {
+   "chunk_idx": 6,
+   "local_idx": 15,
+   "title": "Jamuan Perpisahan",
+   "word_count": 1605
+  },
+  "317": {
+   "chunk_idx": 6,
+   "local_idx": 16,
+   "title": "Petunjuk",
+   "word_count": 1631
+  },
+  "318": {
+   "chunk_idx": 6,
+   "local_idx": 17,
+   "title": "Mencari Gara-gara",
+   "word_count": 1457
+  },
+  "319": {
+   "chunk_idx": 6,
+   "local_idx": 18,
+   "title": "Kini Tak Lagi Seperti Dahulu",
+   "word_count": 2022
+  },
+  "320": {
+   "chunk_idx": 6,
+   "local_idx": 19,
+   "title": "Zaman Telah Berubah (2)",
+   "word_count": 1584
+  },
+  "321": {
+   "chunk_idx": 6,
+   "local_idx": 20,
+   "title": "Identitas",
+   "word_count": 1332
+  },
+  "322": {
+   "chunk_idx": 6,
+   "local_idx": 21,
+   "title": "Masa Lalu",
+   "word_count": 1377
+  },
+  "323": {
+   "chunk_idx": 6,
+   "local_idx": 22,
+   "title": "Merencanakan Pembunuhan",
+   "word_count": 1444
+  },
+  "324": {
+   "chunk_idx": 6,
+   "local_idx": 23,
+   "title": "Qian Family Patriarch",
+   "word_count": 1798
+  },
+  "325": {
+   "chunk_idx": 6,
+   "local_idx": 24,
+   "title": "Pengepungan Patriark Qian",
+   "word_count": 1703
+  },
+  "326": {
+   "chunk_idx": 6,
+   "local_idx": 25,
+   "title": "Penanganan",
+   "word_count": 1547
+  },
+  "327": {
+   "chunk_idx": 6,
+   "local_idx": 26,
+   "title": "Kepala Ketiga",
+   "word_count": 1601
+  },
+  "328": {
+   "chunk_idx": 6,
+   "local_idx": 27,
+   "title": "Interogasi",
+   "word_count": 1414
+  },
+  "329": {
+   "chunk_idx": 6,
+   "local_idx": 28,
+   "title": "Evil Pill",
+   "word_count": 1509
+  },
+  "330": {
+   "chunk_idx": 6,
+   "local_idx": 29,
+   "title": "Disintegrasi",
+   "word_count": 1554
+  },
+  "331": {
+   "chunk_idx": 6,
+   "local_idx": 30,
+   "title": "Pikiran yang Bercabang",
+   "word_count": 2060
+  },
+  "332": {
+   "chunk_idx": 6,
+   "local_idx": 31,
+   "title": "Menyisir Pegunungan",
+   "word_count": 1544
+  },
+  "333": {
+   "chunk_idx": 6,
+   "local_idx": 32,
+   "title": "Perubahan Tak Terduga",
+   "word_count": 1690
+  },
+  "334": {
+   "chunk_idx": 6,
+   "local_idx": 33,
+   "title": "Jalan Iblis",
+   "word_count": 1872
+  },
+  "335": {
+   "chunk_idx": 6,
+   "local_idx": 34,
+   "title": "Konfrontasi",
+   "word_count": 1434
+  },
+  "336": {
+   "chunk_idx": 6,
+   "local_idx": 35,
+   "title": "Jalan yang Berbeda",
+   "word_count": 1426
+  },
+  "337": {
+   "chunk_idx": 6,
+   "local_idx": 36,
+   "title": "Kemunculan",
+   "word_count": 1464
+  },
+  "338": {
+   "chunk_idx": 6,
+   "local_idx": 37,
+   "title": "Siluman Agung",
+   "word_count": 1778
+  },
+  "339": {
+   "chunk_idx": 6,
+   "local_idx": 38,
+   "title": "Hukum",
+   "word_count": 1500
+  },
+  "340": {
+   "chunk_idx": 6,
+   "local_idx": 39,
+   "title": "Keseimbangan Kekuatan",
+   "word_count": 1696
+  },
+  "341": {
+   "chunk_idx": 6,
+   "local_idx": 40,
+   "title": "Bencana Dao",
+   "word_count": 1542
+  },
+  "342": {
+   "chunk_idx": 6,
+   "local_idx": 41,
+   "title": "Jalan Keluar",
+   "word_count": 1736
+  },
+  "343": {
+   "chunk_idx": 6,
+   "local_idx": 42,
+   "title": "Pilihan",
+   "word_count": 1453
+  },
+  "344": {
+   "chunk_idx": 6,
+   "local_idx": 43,
+   "title": "Keputusan",
+   "word_count": 1582
+  },
+  "345": {
+   "chunk_idx": 6,
+   "local_idx": 44,
+   "title": "Grand Array",
+   "word_count": 1571
+  },
+  "346": {
+   "chunk_idx": 6,
+   "local_idx": 45,
+   "title": "Pengajaran",
+   "word_count": 1652
+  },
+  "347": {
+   "chunk_idx": 6,
+   "local_idx": 46,
+   "title": "Melampaui Sepuluh Pola",
+   "word_count": 1507
+  },
+  "348": {
+   "chunk_idx": 6,
+   "local_idx": 47,
+   "title": "Pencerahan",
+   "word_count": 1470
+  },
+  "349": {
+   "chunk_idx": 6,
+   "local_idx": 48,
+   "title": "Sebelas Pola",
+   "word_count": 1521
+  },
+  "350": {
+   "chunk_idx": 6,
+   "local_idx": 49,
+   "title": "Mengubah Takdir",
+   "word_count": 1414
+  },
+  "351": {
+   "chunk_idx": 7,
+   "local_idx": 0,
+   "title": "Kesepakatan",
+   "word_count": 1570
+  },
+  "352": {
+   "chunk_idx": 7,
+   "local_idx": 1,
+   "title": "Penggalangan Dana",
+   "word_count": 1851
+  },
+  "353": {
+   "chunk_idx": 7,
+   "local_idx": 2,
+   "title": "Bobot",
+   "word_count": 1605
+  },
+  "354": {
+   "chunk_idx": 7,
+   "local_idx": 3,
+   "title": "Penyitaan",
+   "word_count": 1681
+  },
+  "355": {
+   "chunk_idx": 7,
+   "local_idx": 4,
+   "title": "Ahli Formasi",
+   "word_count": 1972
+  },
+  "356": {
+   "chunk_idx": 7,
+   "local_idx": 5,
+   "title": "Pusat Kendali Demon-Slaying Array",
+   "word_count": 1685
+  },
+  "357": {
+   "chunk_idx": 7,
+   "local_idx": 6,
+   "title": "Rampung",
+   "word_count": 1217
+  },
+  "358": {
+   "chunk_idx": 7,
+   "local_idx": 7,
+   "title": "Pertempuran Dimulai",
+   "word_count": 1811
+  },
+  "359": {
+   "chunk_idx": 7,
+   "local_idx": 8,
+   "title": "Mengaktifkan Formasi",
+   "word_count": 1588
+  },
+  "360": {
+   "chunk_idx": 7,
+   "local_idx": 9,
+   "title": "Penundukan dan Pembantaian",
+   "word_count": 1993
+  },
+  "361": {
+   "chunk_idx": 7,
+   "local_idx": 10,
+   "title": "Mengaktifkan Formasi",
+   "word_count": 1717
+  },
+  "362": {
+   "chunk_idx": 7,
+   "local_idx": 11,
+   "title": "Penaklukan",
+   "word_count": 2204
+  },
+  "363": {
+   "chunk_idx": 7,
+   "local_idx": 12,
+   "title": "Menanam Iblis",
+   "word_count": 1948
+  },
+  "364": {
+   "chunk_idx": 7,
+   "local_idx": 13,
+   "title": "Keruntuhan",
+   "word_count": 1647
+  },
+  "365": {
+   "chunk_idx": 7,
+   "local_idx": 14,
+   "title": "Istirahat",
+   "word_count": 1327
+  },
+  "366": {
+   "chunk_idx": 7,
+   "local_idx": 15,
+   "title": "Gelombang",
+   "word_count": 1914
+  },
+  "367": {
+   "chunk_idx": 7,
+   "local_idx": 16,
+   "title": "Immortal Pattern",
+   "word_count": 1673
+  },
+  "368": {
+   "chunk_idx": 7,
+   "local_idx": 17,
+   "title": "Menerima Murid",
+   "word_count": 1743
+  },
+  "369": {
+   "chunk_idx": 7,
+   "local_idx": 18,
+   "title": "Junior Brother Cilik",
+   "word_count": 1636
+  },
+  "370": {
+   "chunk_idx": 7,
+   "local_idx": 19,
+   "title": "Warisan",
+   "word_count": 2040
+  },
+  "371": {
+   "chunk_idx": 7,
+   "local_idx": 20,
+   "title": "Turun Gunung",
+   "word_count": 2204
+  },
+  "372": {
+   "chunk_idx": 7,
+   "local_idx": 21,
+   "title": "Ujian Sertifikasi",
+   "word_count": 1965
+  },
+  "373": {
+   "chunk_idx": 7,
+   "local_idx": 22,
+   "title": "Azure Cloud Sect",
+   "word_count": 1588
+  },
+  "374": {
+   "chunk_idx": 7,
+   "local_idx": 23,
+   "title": "Evaluasi Ujian",
+   "word_count": 2118
+  },
+  "375": {
+   "chunk_idx": 7,
+   "local_idx": 24,
+   "title": "Tingkat Pertama",
+   "word_count": 1020
+  },
+  "376": {
+   "chunk_idx": 7,
+   "local_idx": 25,
+   "title": "Tingkat Satu (2)",
+   "word_count": 1380
+  },
+  "377": {
+   "chunk_idx": 7,
+   "local_idx": 26,
+   "title": "Perayaan Keabadian",
+   "word_count": 1848
+  },
+  "378": {
+   "chunk_idx": 7,
+   "local_idx": 27,
+   "title": "Mengembara",
+   "word_count": 1879
+  },
+  "379": {
+   "chunk_idx": 7,
+   "local_idx": 28,
+   "title": "Divine Sense Tertinggi",
+   "word_count": 1660
+  },
+  "380": {
+   "chunk_idx": 7,
+   "local_idx": 29,
+   "title": "Ultimate Formation",
+   "word_count": 1306
+  },
+  "381": {
+   "chunk_idx": 7,
+   "local_idx": 30,
+   "title": "Kota Kecil",
+   "word_count": 1780
+  },
+  "382": {
+   "chunk_idx": 7,
+   "local_idx": 31,
+   "title": "Sun Family",
+   "word_count": 1599
+  },
+  "383": {
+   "chunk_idx": 7,
+   "local_idx": 32,
+   "title": "Rencana",
+   "word_count": 1728
+  },
+  "384": {
+   "chunk_idx": 7,
+   "local_idx": 33,
+   "title": "Ladang Spiritual",
+   "word_count": 1804
+  },
+  "385": {
+   "chunk_idx": 7,
+   "local_idx": 34,
+   "title": "Formasi",
+   "word_count": 2013
+  },
+  "386": {
+   "chunk_idx": 7,
+   "local_idx": 35,
+   "title": "Provokasi",
+   "word_count": 2026
+  },
+  "387": {
+   "chunk_idx": 7,
+   "local_idx": 36,
+   "title": "Penundukan",
+   "word_count": 1727
+  },
+  "388": {
+   "chunk_idx": 7,
+   "local_idx": 37,
+   "title": "Petunjuk",
+   "word_count": 1656
+  },
+  "389": {
+   "chunk_idx": 7,
+   "local_idx": 38,
+   "title": "Misterius",
+   "word_count": 1821
+  },
+  "390": {
+   "chunk_idx": 7,
+   "local_idx": 39,
+   "title": "Formasi Tersembunyi",
+   "word_count": 1892
+  },
+  "391": {
+   "chunk_idx": 7,
+   "local_idx": 40,
+   "title": "Tanah Tebal",
+   "word_count": 1654
+  },
+  "392": {
+   "chunk_idx": 7,
+   "local_idx": 41,
+   "title": "Jalan Singkat",
+   "word_count": 1455
+  },
+  "393": {
+   "chunk_idx": 7,
+   "local_idx": 42,
+   "title": "Makna Dao (1)",
+   "word_count": 2319
+  },
+  "394": {
+   "chunk_idx": 7,
+   "local_idx": 43,
+   "title": "Menarik Garis (1)",
+   "word_count": 1897
+  },
+  "395": {
+   "chunk_idx": 7,
+   "local_idx": 44,
+   "title": "Emperor Heaven and Earth Diagram (1)",
+   "word_count": 1606
+  },
+  "396": {
+   "chunk_idx": 7,
+   "local_idx": 45,
+   "title": "Menyelamatkan Diri (1)",
+   "word_count": 1648
+  },
+  "397": {
+   "chunk_idx": 7,
+   "local_idx": 46,
+   "title": "Thick Earth Formation (1)",
+   "word_count": 2039
+  },
+  "398": {
+   "chunk_idx": 7,
+   "local_idx": 47,
+   "title": "Formasi (1)",
+   "word_count": 1629
+  },
+  "399": {
+   "chunk_idx": 7,
+   "local_idx": 48,
+   "title": "Merebut Formasi (1)",
+   "word_count": 2074
+  },
+  "400": {
+   "chunk_idx": 7,
+   "local_idx": 49,
+   "title": "Daya Gentar Zhen (1)",
+   "word_count": 1671
+  },
+  "401": {
+   "chunk_idx": 8,
+   "local_idx": 0,
+   "title": "Warisan (1)",
+   "word_count": 2142
+  },
+  "402": {
+   "chunk_idx": 8,
+   "local_idx": 1,
+   "title": "Perayaan Tahun Baru dalam Perjalanan (1)",
+   "word_count": 1966
+  },
+  "403": {
+   "chunk_idx": 8,
+   "local_idx": 2,
+   "title": "Tamu Tak Diundang (1)",
+   "word_count": 2088
+  },
+  "404": {
+   "chunk_idx": 8,
+   "local_idx": 3,
+   "title": "Pendeta Tao (1)",
+   "word_count": 1706
+  },
+  "405": {
+   "chunk_idx": 8,
+   "local_idx": 4,
+   "title": "Tingkat Kedelapan (1)",
+   "word_count": 2031
+  },
+  "406": {
+   "chunk_idx": 8,
+   "local_idx": 5,
+   "title": "Tingkat Kedelapan (2)",
+   "word_count": 1038
+  },
+  "407": {
+   "chunk_idx": 8,
+   "local_idx": 6,
+   "title": "Ultimate Formation",
+   "word_count": 964
+  },
+  "408": {
+   "chunk_idx": 8,
+   "local_idx": 7,
+   "title": "Ultimate Formation",
+   "word_count": 809
+  },
+  "409": {
+   "chunk_idx": 8,
+   "local_idx": 8,
+   "title": "Minor Hidden Spirit Sect (1)",
+   "word_count": 1652
+  },
+  "410": {
+   "chunk_idx": 8,
+   "local_idx": 9,
+   "title": "Perjalanan (1)",
+   "word_count": 1910
+  },
+  "411": {
+   "chunk_idx": 8,
+   "local_idx": 10,
+   "title": "South Yue City (1)",
+   "word_count": 1785
+  },
+  "412": {
+   "chunk_idx": 8,
+   "local_idx": 11,
+   "title": "Kawan Lama (1)",
+   "word_count": 1885
+  },
+  "413": {
+   "chunk_idx": 8,
+   "local_idx": 12,
+   "title": "Menghilang (1)",
+   "word_count": 1901
+  },
+  "414": {
+   "chunk_idx": 8,
+   "local_idx": 13,
+   "title": "Tambang (1)",
+   "word_count": 1793
+  },
+  "415": {
+   "chunk_idx": 8,
+   "local_idx": 14,
+   "title": "Kondisi Kematian (1)",
+   "word_count": 1555
+  },
+  "416": {
+   "chunk_idx": 8,
+   "local_idx": 15,
+   "title": "Penyebab Kematian (1)",
+   "word_count": 2049
+  },
+  "417": {
+   "chunk_idx": 8,
+   "local_idx": 16,
+   "title": "Kediaman Gua (1)",
+   "word_count": 1701
+  },
+  "418": {
+   "chunk_idx": 8,
+   "local_idx": 17,
+   "title": "Sekali Pangkas (1)",
+   "word_count": 2039
+  },
+  "419": {
+   "chunk_idx": 8,
+   "local_idx": 18,
+   "title": "Tangyuan (1)",
+   "word_count": 1973
+  },
+  "420": {
+   "chunk_idx": 8,
+   "local_idx": 19,
+   "title": "Petunjuk (1)",
+   "word_count": 2174
+  },
+  "421": {
+   "chunk_idx": 8,
+   "local_idx": 20,
+   "title": "Pemakaman (1)",
+   "word_count": 1782
+  },
+  "422": {
+   "chunk_idx": 8,
+   "local_idx": 21,
+   "title": "Preman (1)",
+   "word_count": 1504
+  },
+  "423": {
+   "chunk_idx": 8,
+   "local_idx": 22,
+   "title": "Membuntuti (1)",
+   "word_count": 1767
+  },
+  "424": {
+   "chunk_idx": 8,
+   "local_idx": 23,
+   "title": "Perhitungan (1)",
+   "word_count": 1789
+  },
+  "425": {
+   "chunk_idx": 8,
+   "local_idx": 24,
+   "title": "Rencana Pembunuhan (1)",
+   "word_count": 1945
+  },
+  "426": {
+   "chunk_idx": 8,
+   "local_idx": 25,
+   "title": "Penyelamatan (1)",
+   "word_count": 978
+  },
+  "427": {
+   "chunk_idx": 8,
+   "local_idx": 26,
+   "title": "Menyelamatkan Orang (2)",
+   "word_count": 1306
+  },
+  "428": {
+   "chunk_idx": 8,
+   "local_idx": 27,
+   "title": "Menjual Jasad (1)",
+   "word_count": 1759
+  },
+  "429": {
+   "chunk_idx": 8,
+   "local_idx": 28,
+   "title": "Menghilang (1)",
+   "word_count": 1755
+  },
+  "430": {
+   "chunk_idx": 8,
+   "local_idx": 29,
+   "title": "Menampakkan Debu (1)",
+   "word_count": 2094
+  },
+  "431": {
+   "chunk_idx": 8,
+   "local_idx": 30,
+   "title": "Hundred Flower Tower (1)",
+   "word_count": 1540
+  },
+  "432": {
+   "chunk_idx": 8,
+   "local_idx": 31,
+   "title": "Kultivator Perempuan (1)",
+   "word_count": 1579
+  },
+  "433": {
+   "chunk_idx": 8,
+   "local_idx": 32,
+   "title": "Kesepian (1)",
+   "word_count": 1948
+  },
+  "434": {
+   "chunk_idx": 8,
+   "local_idx": 33,
+   "title": "Bertindak (1)",
+   "word_count": 1690
+  },
+  "435": {
+   "chunk_idx": 8,
+   "local_idx": 34,
+   "title": "Corpse Blood Pill (1)",
+   "word_count": 1063
+  },
+  "436": {
+   "chunk_idx": 8,
+   "local_idx": 35,
+   "title": "Corpse Blood Pill (2)",
+   "word_count": 1476
+  },
+  "437": {
+   "chunk_idx": 8,
+   "local_idx": 36,
+   "title": "Tak Boleh Melihat (1)",
+   "word_count": 1965
+  },
+  "438": {
+   "chunk_idx": 8,
+   "local_idx": 37,
+   "title": "Zhang Quan (1)",
+   "word_count": 1643
+  },
+  "439": {
+   "chunk_idx": 8,
+   "local_idx": 38,
+   "title": "Penculikan (1)",
+   "word_count": 2278
+  },
+  "440": {
+   "chunk_idx": 8,
+   "local_idx": 39,
+   "title": "Menangkap Mayat (1)",
+   "word_count": 1861
+  },
+  "441": {
+   "chunk_idx": 8,
+   "local_idx": 40,
+   "title": "Corpse Formation (1)",
+   "word_count": 1860
+  },
+  "442": {
+   "chunk_idx": 8,
+   "local_idx": 41,
+   "title": "Menghapus Jejak (1)",
+   "word_count": 1649
+  },
+  "443": {
+   "chunk_idx": 8,
+   "local_idx": 42,
+   "title": "Pemurnian Mayat (1)",
+   "word_count": 1810
+  },
+  "444": {
+   "chunk_idx": 8,
+   "local_idx": 43,
+   "title": "Memandang Hina",
+   "word_count": 1969
+  },
+  "445": {
+   "chunk_idx": 8,
+   "local_idx": 44,
+   "title": "Bersembunyi (1)",
+   "word_count": 1689
+  },
+  "446": {
+   "chunk_idx": 8,
+   "local_idx": 45,
+   "title": "Corpse Walking Stronghold (1)",
+   "word_count": 1901
+  },
+  "447": {
+   "chunk_idx": 8,
+   "local_idx": 46,
+   "title": "Instructor Yan (1)",
+   "word_count": 1673
+  },
+  "448": {
+   "chunk_idx": 8,
+   "local_idx": 47,
+   "title": "Spiritual Pivot Formation (1)",
+   "word_count": 2131
+  },
+  "449": {
+   "chunk_idx": 8,
+   "local_idx": 48,
+   "title": "Di Balik Layar (1)",
+   "word_count": 1924
+  },
+  "450": {
+   "chunk_idx": 8,
+   "local_idx": 49,
+   "title": "Penemuan (1)",
+   "word_count": 998
+  },
+  "451": {
+   "chunk_idx": 9,
+   "local_idx": 0,
+   "title": "Penemuan (2)",
+   "word_count": 1225
+  },
+  "452": {
+   "chunk_idx": 9,
+   "local_idx": 1,
+   "title": "Menyerang Benteng (1)",
+   "word_count": 1992
+  },
+  "453": {
+   "chunk_idx": 9,
+   "local_idx": 2,
+   "title": "Bertempur (1)",
+   "word_count": 2262
+  },
+  "454": {
+   "chunk_idx": 9,
+   "local_idx": 3,
+   "title": "Sekat (1)",
+   "word_count": 2125
+  },
+  "455": {
+   "chunk_idx": 9,
+   "local_idx": 4,
+   "title": "Dirampok (1)",
+   "word_count": 1596
+  },
+  "456": {
+   "chunk_idx": 9,
+   "local_idx": 5,
+   "title": "Murka (1)",
+   "word_count": 1678
+  },
+  "457": {
+   "chunk_idx": 9,
+   "local_idx": 6,
+   "title": "Perairan Dalam (1)",
+   "word_count": 1832
+  },
+  "458": {
+   "chunk_idx": 9,
+   "local_idx": 7,
+   "title": "Membuka Peti Mati (1)",
+   "word_count": 1743
+  },
+  "459": {
+   "chunk_idx": 9,
+   "local_idx": 8,
+   "title": "Spiritual Pivot (1)",
+   "word_count": 2013
+  },
+  "460": {
+   "chunk_idx": 9,
+   "local_idx": 9,
+   "title": "Dendam dan Kebencian (1)",
+   "word_count": 1826
+  },
+  "461": {
+   "chunk_idx": 9,
+   "local_idx": 10,
+   "title": "Divine Thought Slaughter (1)",
+   "word_count": 1838
+  },
+  "462": {
+   "chunk_idx": 9,
+   "local_idx": 11,
+   "title": "Manifestasi (1)",
+   "word_count": 1874
+  },
+  "463": {
+   "chunk_idx": 9,
+   "local_idx": 12,
+   "title": "Membuka Lukisan (1)",
+   "word_count": 1033
+  },
+  "464": {
+   "chunk_idx": 9,
+   "local_idx": 13,
+   "title": "Membuka Lukisan (2)",
+   "word_count": 1389
+  },
+  "465": {
+   "chunk_idx": 9,
+   "local_idx": 14,
+   "title": "Memakan dan Dimakan (1)",
+   "word_count": 1594
+  },
+  "466": {
+   "chunk_idx": 9,
+   "local_idx": 15,
+   "title": "Makan Lebih Banyak (1)",
+   "word_count": 1066
+  },
+  "467": {
+   "chunk_idx": 9,
+   "local_idx": 16,
+   "title": "Makan Lebih Banyak (2)",
+   "word_count": 976
+  },
+  "468": {
+   "chunk_idx": 9,
+   "local_idx": 17,
+   "title": "Makan Lebih Banyak (3)",
+   "word_count": 1288
+  },
+  "469": {
+   "chunk_idx": 9,
+   "local_idx": 18,
+   "title": "Kekacauan (1)",
+   "word_count": 1700
+  },
+  "470": {
+   "chunk_idx": 9,
+   "local_idx": 19,
+   "title": "Tambang Mayat (1)",
+   "word_count": 1981
+  },
+  "471": {
+   "chunk_idx": 9,
+   "local_idx": 20,
+   "title": "Lu Family (1)",
+   "word_count": 1826
+  },
+  "472": {
+   "chunk_idx": 9,
+   "local_idx": 21,
+   "title": "Capitalist Lu (1)",
+   "word_count": 1607
+  },
+  "473": {
+   "chunk_idx": 9,
+   "local_idx": 22,
+   "title": "Petunjuk (1)",
+   "word_count": 1738
+  },
+  "474": {
+   "chunk_idx": 9,
+   "local_idx": 23,
+   "title": "Shuisheng (1)",
+   "word_count": 972
+  },
+  "475": {
+   "chunk_idx": 9,
+   "local_idx": 24,
+   "title": "Shuisheng (2)",
+   "word_count": 1305
+  },
+  "476": {
+   "chunk_idx": 9,
+   "local_idx": 25,
+   "title": "Rahasia (1)",
+   "word_count": 1581
+  },
+  "477": {
+   "chunk_idx": 9,
+   "local_idx": 26,
+   "title": "Belati di Ujung Peta (1)",
+   "word_count": 1927
+  },
+  "478": {
+   "chunk_idx": 9,
+   "local_idx": 27,
+   "title": "Membantu Tiran (1)",
+   "word_count": 1596
+  },
+  "479": {
+   "chunk_idx": 9,
+   "local_idx": 28,
+   "title": "Hal Buruk (1)",
+   "word_count": 974
+  },
+  "480": {
+   "chunk_idx": 9,
+   "local_idx": 29,
+   "title": "Hal Buruk (2)",
+   "word_count": 1626
+  },
+  "481": {
+   "chunk_idx": 9,
+   "local_idx": 30,
+   "title": "Menyusun Rencana (1)",
+   "word_count": 1426
+  },
+  "482": {
+   "chunk_idx": 9,
+   "local_idx": 31,
+   "title": "Mengintip (1)",
+   "word_count": 2000
+  },
+  "483": {
+   "chunk_idx": 9,
+   "local_idx": 32,
+   "title": "Harimau Kecil (1)",
+   "word_count": 1691
+  },
+  "484": {
+   "chunk_idx": 9,
+   "local_idx": 33,
+   "title": "Formation of Ten Thousand Corpses (1)",
+   "word_count": 2227
+  },
+  "485": {
+   "chunk_idx": 9,
+   "local_idx": 34,
+   "title": "Bermalas-malasan (1)",
+   "word_count": 1620
+  },
+  "486": {
+   "chunk_idx": 9,
+   "local_idx": 35,
+   "title": "Sulit Sekali (1)",
+   "word_count": 1998
+  },
+  "487": {
+   "chunk_idx": 9,
+   "local_idx": 36,
+   "title": "Berhasil Diperoleh (1)",
+   "word_count": 1555
+  },
+  "488": {
+   "chunk_idx": 9,
+   "local_idx": 37,
+   "title": "Pencapaian Besar (1)",
+   "word_count": 1061
+  },
+  "489": {
+   "chunk_idx": 9,
+   "local_idx": 38,
+   "title": "Pencapaian Besar (2)",
+   "word_count": 1296
+  },
+  "490": {
+   "chunk_idx": 9,
+   "local_idx": 39,
+   "title": "Membuntuti Zhang Quan",
+   "word_count": 1862
+  },
+  "491": {
+   "chunk_idx": 9,
+   "local_idx": 40,
+   "title": "Zombi Kecil (1)",
+   "word_count": 2292
+  },
+  "492": {
+   "chunk_idx": 9,
+   "local_idx": 41,
+   "title": "Nama Taois (1)",
+   "word_count": 1638
+  },
+  "493": {
+   "chunk_idx": 9,
+   "local_idx": 42,
+   "title": "Mengincar (1)",
+   "word_count": 1598
+  },
+  "494": {
+   "chunk_idx": 9,
+   "local_idx": 43,
+   "title": "Menyusun Rencana (1)",
+   "word_count": 1839
+  },
+  "495": {
+   "chunk_idx": 9,
+   "local_idx": 44,
+   "title": "Ilmu Mayat (1)",
+   "word_count": 1029
+  },
+  "496": {
+   "chunk_idx": 9,
+   "local_idx": 45,
+   "title": "Ilmu Mayat (2)",
+   "word_count": 1588
+  },
+  "497": {
+   "chunk_idx": 9,
+   "local_idx": 46,
+   "title": "Corpse King (1)",
+   "word_count": 1817
+  },
+  "498": {
+   "chunk_idx": 9,
+   "local_idx": 47,
+   "title": "Binatang (1)",
+   "word_count": 985
+  },
+  "499": {
+   "chunk_idx": 9,
+   "local_idx": 48,
+   "title": "Binatang (2)",
+   "word_count": 1270
+  },
+  "500": {
+   "chunk_idx": 9,
+   "local_idx": 49,
+   "title": "Serigala Tak Tahu Balas Budi (1)",
+   "word_count": 1710
+  },
+  "501": {
+   "chunk_idx": 10,
+   "local_idx": 0,
+   "title": "Mencuri Makanan (1)",
+   "word_count": 1563
+  },
+  "502": {
+   "chunk_idx": 10,
+   "local_idx": 1,
+   "title": "Golden Lock Three Lotus Earthfire (1)",
+   "word_count": 1573
+  },
+  "503": {
+   "chunk_idx": 10,
+   "local_idx": 2,
+   "title": "Zombi Menambang (1)",
+   "word_count": 995
+  },
+  "504": {
+   "chunk_idx": 10,
+   "local_idx": 3,
+   "title": "Zombi Menambang (2)",
+   "word_count": 1406
+  },
+  "505": {
+   "chunk_idx": 10,
+   "local_idx": 4,
+   "title": "Ambisi (1)",
+   "word_count": 1698
+  },
+  "506": {
+   "chunk_idx": 10,
+   "local_idx": 5,
+   "title": "Menutupi Langit dengan Satu Tangan (1)",
+   "word_count": 2234
+  },
+  "507": {
+   "chunk_idx": 10,
+   "local_idx": 6,
+   "title": "Paku Peti Mati (1)",
+   "word_count": 2131
+  },
+  "508": {
+   "chunk_idx": 10,
+   "local_idx": 7,
+   "title": "Si Kepodang Kecil (1)",
+   "word_count": 1665
+  },
+  "509": {
+   "chunk_idx": 10,
+   "local_idx": 8,
+   "title": "Arus Bawah (1)",
+   "word_count": 922
+  },
+  "510": {
+   "chunk_idx": 10,
+   "local_idx": 9,
+   "title": "Arus Bawah (2)",
+   "word_count": 1329
+  },
+  "511": {
+   "chunk_idx": 10,
+   "local_idx": 10,
+   "title": "Berhasil Diramal (1)",
+   "word_count": 1835
+  },
+  "512": {
+   "chunk_idx": 10,
+   "local_idx": 11,
+   "title": "Melahirkan Iblis (1)",
+   "word_count": 1962
+  },
+  "513": {
+   "chunk_idx": 10,
+   "local_idx": 12,
+   "title": "Pemurnian (1)",
+   "word_count": 1710
+  },
+  "514": {
+   "chunk_idx": 10,
+   "local_idx": 13,
+   "title": "Perebutan Corpse King",
+   "word_count": 1938
+  },
+  "515": {
+   "chunk_idx": 10,
+   "local_idx": 14,
+   "title": "Para Leluhur (1)",
+   "word_count": 1821
+  },
+  "516": {
+   "chunk_idx": 10,
+   "local_idx": 15,
+   "title": "Memberi Makan Siapa (1)",
+   "word_count": 1020
+  },
+  "517": {
+   "chunk_idx": 10,
+   "local_idx": 16,
+   "title": "Memberi Makan Siapa (2)",
+   "word_count": 940
+  },
+  "518": {
+   "chunk_idx": 10,
+   "local_idx": 17,
+   "title": "Memberi Makan Siapa (3)",
+   "word_count": 652
+  },
+  "519": {
+   "chunk_idx": 10,
+   "local_idx": 18,
+   "title": "Persembahan (1)",
+   "word_count": 1696
+  },
+  "520": {
+   "chunk_idx": 10,
+   "local_idx": 19,
+   "title": "Sangat Kuat (1)",
+   "word_count": 1632
+  },
+  "521": {
+   "chunk_idx": 10,
+   "local_idx": 20,
+   "title": "Di Luar Kehendak (1)",
+   "word_count": 1048
+  },
+  "522": {
+   "chunk_idx": 10,
+   "local_idx": 21,
+   "title": "Di Luar Kehendak (2)",
+   "word_count": 1025
+  },
+  "523": {
+   "chunk_idx": 10,
+   "local_idx": 22,
+   "title": "Di Luar Kehendak (3)",
+   "word_count": 943
+  },
+  "524": {
+   "chunk_idx": 10,
+   "local_idx": 23,
+   "title": "Memancing (1)",
+   "word_count": 1745
+  },
+  "525": {
+   "chunk_idx": 10,
+   "local_idx": 24,
+   "title": "Persiapan Perang (1)",
+   "word_count": 1981
+  },
+  "526": {
+   "chunk_idx": 10,
+   "local_idx": 25,
+   "title": "Zhang Family Ancestral Master (1)",
+   "word_count": 987
+  },
+  "527": {
+   "chunk_idx": 10,
+   "local_idx": 26,
+   "title": "Zhang Family Ancestral Master (2)",
+   "word_count": 946
+  },
+  "528": {
+   "chunk_idx": 10,
+   "local_idx": 27,
+   "title": "Copper Corpse",
+   "word_count": 669
+  },
+  "529": {
+   "chunk_idx": 10,
+   "local_idx": 28,
+   "title": "Pertarungan Sengit (1)",
+   "word_count": 1031
+  },
+  "530": {
+   "chunk_idx": 10,
+   "local_idx": 29,
+   "title": "Pertarungan Sengit (2)",
+   "word_count": 1010
+  },
+  "531": {
+   "chunk_idx": 10,
+   "local_idx": 30,
+   "title": "Pertarungan Sengit (3)",
+   "word_count": 1043
+  },
+  "532": {
+   "chunk_idx": 10,
+   "local_idx": 31,
+   "title": "Pertarungan Sengit (4)",
+   "word_count": 955
+  },
+  "533": {
+   "chunk_idx": 10,
+   "local_idx": 32,
+   "title": "Corpse Soldiers (1)",
+   "word_count": 1086
+  },
+  "534": {
+   "chunk_idx": 10,
+   "local_idx": 33,
+   "title": "Corpse Soldiers (2)",
+   "word_count": 1071
+  },
+  "535": {
+   "chunk_idx": 10,
+   "local_idx": 34,
+   "title": "Ancaman Corpse Soldiers",
+   "word_count": 1013
+  },
+  "536": {
+   "chunk_idx": 10,
+   "local_idx": 35,
+   "title": "Thirteen Stripes (1)",
+   "word_count": 1031
+  },
+  "537": {
+   "chunk_idx": 10,
+   "local_idx": 36,
+   "title": "Thirteen Stripes (2)",
+   "word_count": 983
+  },
+  "538": {
+   "chunk_idx": 10,
+   "local_idx": 37,
+   "title": "Thirteen Stripes (3)",
+   "word_count": 1036
+  },
+  "539": {
+   "chunk_idx": 10,
+   "local_idx": 38,
+   "title": "Meloloskan Diri (1)",
+   "word_count": 994
+  },
+  "540": {
+   "chunk_idx": 10,
+   "local_idx": 39,
+   "title": "Meloloskan Diri (2)",
+   "word_count": 982
+  },
+  "541": {
+   "chunk_idx": 10,
+   "local_idx": 40,
+   "title": "Meloloskan Diri (3)",
+   "word_count": 1051
+  },
+  "542": {
+   "chunk_idx": 10,
+   "local_idx": 41,
+   "title": "Mematahkan Formasi (1)",
+   "word_count": 1017
+  },
+  "543": {
+   "chunk_idx": 10,
+   "local_idx": 42,
+   "title": "Mematahkan Formasi (2)",
+   "word_count": 993
+  },
+  "544": {
+   "chunk_idx": 10,
+   "local_idx": 43,
+   "title": "Mematahkan Formasi (3)",
+   "word_count": 987
+  },
+  "545": {
+   "chunk_idx": 10,
+   "local_idx": 44,
+   "title": "Pengejaran (1)",
+   "word_count": 1027
+  },
+  "546": {
+   "chunk_idx": 10,
+   "local_idx": 45,
+   "title": "Pengejaran (2)",
+   "word_count": 1008
+  },
+  "547": {
+   "chunk_idx": 10,
+   "local_idx": 46,
+   "title": "Pengejaran (3)",
+   "word_count": 1119
+  },
+  "548": {
+   "chunk_idx": 10,
+   "local_idx": 47,
+   "title": "Pertanda (1)",
+   "word_count": 1051
+  },
+  "549": {
+   "chunk_idx": 10,
+   "local_idx": 48,
+   "title": "Pertanda (2)",
+   "word_count": 1021
+  },
+  "550": {
+   "chunk_idx": 10,
+   "local_idx": 49,
+   "title": "Pertanda (3)",
+   "word_count": 918
+  },
+  "551": {
+   "chunk_idx": 11,
+   "local_idx": 0,
+   "title": "Pemberontakan (1)",
+   "word_count": 987
+  },
+  "552": {
+   "chunk_idx": 11,
+   "local_idx": 1,
+   "title": "Pemberontakan (2)",
+   "word_count": 984
+  },
+  "553": {
+   "chunk_idx": 11,
+   "local_idx": 2,
+   "title": "Pemberontakan (3)",
+   "word_count": 1178
+  },
+  "554": {
+   "chunk_idx": 11,
+   "local_idx": 3,
+   "title": "Berlutut (1)",
+   "word_count": 986
+  },
+  "555": {
+   "chunk_idx": 11,
+   "local_idx": 4,
+   "title": "Berlutut (2)",
+   "word_count": 1016
+  },
+  "556": {
+   "chunk_idx": 11,
+   "local_idx": 5,
+   "title": "Berlutut (3)",
+   "word_count": 1004
+  },
+  "557": {
+   "chunk_idx": 11,
+   "local_idx": 6,
+   "title": "Berlutut (4)",
+   "word_count": 1469
+  },
+  "558": {
+   "chunk_idx": 11,
+   "local_idx": 7,
+   "title": "Memberi Manfaat (1)",
+   "word_count": 974
+  },
+  "559": {
+   "chunk_idx": 11,
+   "local_idx": 8,
+   "title": "Memberi Manfaat (2)",
+   "word_count": 978
+  },
+  "560": {
+   "chunk_idx": 11,
+   "local_idx": 9,
+   "title": "Memberi Manfaat (3)",
+   "word_count": 906
+  },
+  "561": {
+   "chunk_idx": 11,
+   "local_idx": 10,
+   "title": "Buruh Kasar (1)",
+   "word_count": 1032
+  },
+  "562": {
+   "chunk_idx": 11,
+   "local_idx": 11,
+   "title": "Buruh Kasar (2)",
+   "word_count": 998
+  },
+  "563": {
+   "chunk_idx": 11,
+   "local_idx": 12,
+   "title": "Buruh Kasar (3)",
+   "word_count": 1030
+  },
+  "564": {
+   "chunk_idx": 11,
+   "local_idx": 13,
+   "title": "Zombi Kecil (1)",
+   "word_count": 1030
+  },
+  "565": {
+   "chunk_idx": 11,
+   "local_idx": 14,
+   "title": "Zombi Kecil (2)",
+   "word_count": 1041
+  },
+  "566": {
+   "chunk_idx": 11,
+   "local_idx": 15,
+   "title": "Zombi Kecil (3)",
+   "word_count": 1178
+  },
+  "567": {
+   "chunk_idx": 11,
+   "local_idx": 16,
+   "title": "Matilah (1)",
+   "word_count": 1035
+  },
+  "568": {
+   "chunk_idx": 11,
+   "local_idx": 17,
+   "title": "Matilah (2)",
+   "word_count": 896
+  },
+  "569": {
+   "chunk_idx": 11,
+   "local_idx": 18,
+   "title": "Matilah (3)",
+   "word_count": 841
+  },
+  "570": {
+   "chunk_idx": 11,
+   "local_idx": 19,
+   "title": "Perpisahan (1)",
+   "word_count": 992
+  },
+  "571": {
+   "chunk_idx": 11,
+   "local_idx": 20,
+   "title": "Perpisahan (2)",
+   "word_count": 928
+  },
+  "572": {
+   "chunk_idx": 11,
+   "local_idx": 21,
+   "title": "Perpisahan (3)",
+   "word_count": 1318
+  },
+  "573": {
+   "chunk_idx": 11,
+   "local_idx": 22,
+   "title": "Tak Bisa Diperhitungkan (1)",
+   "word_count": 1028
+  },
+  "574": {
+   "chunk_idx": 11,
+   "local_idx": 23,
+   "title": "Tak Bisa Diperhitungkan (2)",
+   "word_count": 914
+  },
+  "575": {
+   "chunk_idx": 11,
+   "local_idx": 24,
+   "title": "Tak Bisa Diperhitungkan (3)",
+   "word_count": 942
+  },
+  "576": {
+   "chunk_idx": 11,
+   "local_idx": 25,
+   "title": "Tak Bisa Diperhitungkan (4)",
+   "word_count": 905
+  },
+  "577": {
+   "chunk_idx": 11,
+   "local_idx": 26,
+   "title": "Anak Abadi (1)",
+   "word_count": 964
+  },
+  "578": {
+   "chunk_idx": 11,
+   "local_idx": 27,
+   "title": "Anak Abadi (2)",
+   "word_count": 937
+  },
+  "579": {
+   "chunk_idx": 11,
+   "local_idx": 28,
+   "title": "Anak Abadi (3)",
+   "word_count": 1186
+  },
+  "580": {
+   "chunk_idx": 11,
+   "local_idx": 29,
+   "title": "Si Water (1)",
+   "word_count": 1005
+  },
+  "581": {
+   "chunk_idx": 11,
+   "local_idx": 30,
+   "title": "Si Water (2)",
+   "word_count": 979
+  },
+  "582": {
+   "chunk_idx": 11,
+   "local_idx": 31,
+   "title": "Si Water (3)",
+   "word_count": 751
+  },
+  "583": {
+   "chunk_idx": 11,
+   "local_idx": 32,
+   "title": "Sembilan Lapisan (1)",
+   "word_count": 973
+  },
+  "584": {
+   "chunk_idx": 11,
+   "local_idx": 33,
+   "title": "Sembilan Lapisan (2)",
+   "word_count": 996
+  },
+  "585": {
+   "chunk_idx": 11,
+   "local_idx": 34,
+   "title": "Sembilan Lapisan (3)",
+   "word_count": 725
+  },
+  "586": {
+   "chunk_idx": 11,
+   "local_idx": 35,
+   "title": "Li Mountain City (1)",
+   "word_count": 1059
+  },
+  "587": {
+   "chunk_idx": 11,
+   "local_idx": 36,
+   "title": "Li Mountain City (2)",
+   "word_count": 1019
+  },
+  "588": {
+   "chunk_idx": 11,
+   "local_idx": 37,
+   "title": "Li Mountain City (3)",
+   "word_count": 1035
+  },
+  "589": {
+   "chunk_idx": 11,
+   "local_idx": 38,
+   "title": "Five Elements Sect (1)",
+   "word_count": 937
+  },
+  "590": {
+   "chunk_idx": 11,
+   "local_idx": 39,
+   "title": "Five Elements Sect (2)",
+   "word_count": 975
+  },
+  "591": {
+   "chunk_idx": 11,
+   "local_idx": 40,
+   "title": "Five Elements Sect (3)",
+   "word_count": 851
+  },
+  "592": {
+   "chunk_idx": 11,
+   "local_idx": 41,
+   "title": "Chief Elder (1)",
+   "word_count": 1002
+  },
+  "593": {
+   "chunk_idx": 11,
+   "local_idx": 42,
+   "title": "Chief Elder (2)",
+   "word_count": 1004
+  },
+  "594": {
+   "chunk_idx": 11,
+   "local_idx": 43,
+   "title": "Chief Elder (3)",
+   "word_count": 1088
+  },
+  "595": {
+   "chunk_idx": 11,
+   "local_idx": 44,
+   "title": "Menjaga Rahasia (1)",
+   "word_count": 935
+  },
+  "596": {
+   "chunk_idx": 11,
+   "local_idx": 45,
+   "title": "Menjaga Rahasia (2)",
+   "word_count": 976
+  },
+  "597": {
+   "chunk_idx": 11,
+   "local_idx": 46,
+   "title": "Menjaga Rahasia (3)",
+   "word_count": 962
+  },
+  "598": {
+   "chunk_idx": 11,
+   "local_idx": 47,
+   "title": "Gerbang Kehidupan (1)",
+   "word_count": 980
+  },
+  "599": {
+   "chunk_idx": 11,
+   "local_idx": 48,
+   "title": "Gerbang Kehidupan (2)",
+   "word_count": 1048
+  },
+  "600": {
+   "chunk_idx": 11,
+   "local_idx": 49,
+   "title": "Gerbang Kehidupan (3)",
+   "word_count": 1109
   }
  }
 }
