@@ -64,6 +64,43 @@ function findMeta(novelId: string): NovelMeta | null {
   return META[novelId] ?? null;
 }
 
+/** All registered novel ids/slugs, plus the meta that owns each. */
+export function allNovelMetas(): { key: string; meta: NovelMeta }[] {
+  return Object.entries(META).map(([key, meta]) => ({ key, meta }));
+}
+
+/**
+ * Every chapter route across every chunked novel, straight from the statically
+ * imported META map.
+ *
+ * Why not read the chunk files: sitemap.ts used fs.readdir/readFile over
+ * data/chapters, and Turbopack traces a dynamic filesystem access as "the whole
+ * project" — 227 MB of chunk JSON landed inside each serverless function and the
+ * Hobby plan rejected the deploy (exceeded_serverless_functions_per_deployment).
+ * META is already imported here for the reader, so this costs nothing extra.
+ * ponytail: titles/dates from the map only. Add chunk fields if the sitemap
+ * ever needs real per-chapter published_at.
+ */
+export function allChunkedChapters(): {
+  novelId: string;
+  number: number;
+  published_at: string;
+}[] {
+  const now = new Date().toISOString();
+  const out: { novelId: string; number: number; published_at: string }[] = [];
+  for (const [novelId, meta] of Object.entries(META)) {
+    const keys = Object.keys(meta.chapter_map).sort(
+      (a, b) => parseFloat(a) - parseFloat(b),
+    );
+    for (const k of keys) {
+      const n = Number(k);
+      if (!Number.isFinite(n)) continue;
+      out.push({ novelId, number: n, published_at: now });
+    }
+  }
+  return out;
+}
+
 export async function getChunkedChapter(
   novelId: string,
   chapterNumber: number,
