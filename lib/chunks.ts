@@ -1,4 +1,3 @@
-import { headers } from "next/headers";
 import type { Chapter } from "./types";
 import moipMeta from "@/data/chapters/moip-meta.json";
 import survivingmartialartssaintMeta from "@/data/chapters/surviving-martial-arts-saint-meta.json";
@@ -56,26 +55,22 @@ const META: Record<string, NovelMeta> = {
 };
 
 /**
- * Resolve the app's own origin so chunk JSON can be fetched over HTTP.
- * Falls back to env hints outside a request scope (build time, tests).
+ * Absolute base URL for chunk fetches, server-side only.
+ *
+ * A relative URL is preferred and is what runs in practice: the browser
+ * resolves /data/... against the page origin, and Next's patched server fetch
+ * resolves it against the incoming request. Node's raw fetch would reject a
+ * relative URL at build time (static generation of /sitemap.xml), so this
+ * supplies an origin for that case via NEXT_PUBLIC_SITE_URL / VERCEL_URL.
+ *
+ * NOT next/headers: lib/chunks.ts is also imported by components/Reader.tsx,
+ * a Client Component, and next/headers is server-only — importing it fails the
+ * Turbopack build outright.
  */
-async function ownOrigin(): Promise<string> {
-  if (typeof window === "undefined") {
-    try {
-      const h = await headers();
-      const host = h.get("host");
-      if (host) {
-        const proto =
-          h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
-        return `${proto}://${host}`;
-      }
-    } catch {
-      // headers() throws outside a request scope; fall through to env.
-    }
-  }
-  const envUrl = process.env.NEXT_PUBLIC_SITE_URL ?? process.env.VERCEL_URL ?? "";
-  if (!envUrl) return "";
-  return envUrl.startsWith("http") ? envUrl : `https://${envUrl}`;
+function serverBase(): string {
+  const env = process.env.NEXT_PUBLIC_SITE_URL ?? process.env.VERCEL_URL ?? "";
+  if (!env) return "";
+  return env.startsWith("http") ? env : `https://${env}`;
 }
 
 // ponytail: 6-entry in-process cache — a 200-chapter chunk is ~1.5 MB and a
@@ -93,9 +88,7 @@ async function loadChunk(novelId: string, chunkIdx: number): Promise<Chapter[]> 
   // fetch() rather than import(): a template-literal import defeats tree-shaking
   // and pulls every chunk into the server bundle (~225 MB). The bytes are already
   // served statically because `npm run build` runs `cp -r data public/data`.
-  const base = await ownOrigin();
-  if (!base) throw new Error(`Cannot resolve origin to load ${path}`);
-
+  const base = typeof window === "undefined" ? serverBase() : "";
   const res = await fetch(`${base}${path}`, { cache: "force-cache" });
   if (!res.ok) throw new Error(`Chunk ${path} unavailable (HTTP ${res.status})`);
   const chunk = (await res.json()) as Chapter[];
