@@ -1,3 +1,4 @@
+import { headers } from "next/headers";
 import type { Chapter } from "./types";
 import moipMeta from "@/data/chapters/moip-meta.json";
 import survivingmartialartssaintMeta from "@/data/chapters/surviving-martial-arts-saint-meta.json";
@@ -54,10 +55,57 @@ const META: Record<string, NovelMeta> = {
   "the-quest-for-immortality": qfiMeta as NovelMeta,
 };
 
+/**
+ * Resolve the app's own origin so chunk JSON can be fetched over HTTP.
+ * Falls back to env hints outside a request scope (build time, tests).
+ */
+async function ownOrigin(): Promise<string> {
+  if (typeof window === "undefined") {
+    try {
+      const h = await headers();
+      const host = h.get("host");
+      if (host) {
+        const proto =
+          h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
+        return `${proto}://${host}`;
+      }
+    } catch {
+      // headers() throws outside a request scope; fall through to env.
+    }
+  }
+  const envUrl = process.env.NEXT_PUBLIC_SITE_URL ?? process.env.VERCEL_URL ?? "";
+  if (!envUrl) return "";
+  return envUrl.startsWith("http") ? envUrl : `https://${envUrl}`;
+}
+
+// ponytail: 6-entry in-process cache — a 200-chapter chunk is ~1.5 MB and a
+// reader session touches prev/current/next. Upgrade path: KV when configured.
+const CHUNK_CACHE = new Map<string, Chapter[]>();
+const CHUNK_CACHE_MAX = 6;
+
 async function loadChunk(novelId: string, chunkIdx: number): Promise<Chapter[]> {
   const pad = String(chunkIdx).padStart(2, "0");
-  const mod = await import(`@/data/chapters/${novelId}-content-${pad}.json`);
-  return mod.default as Chapter[];
+  const path = `/data/chapters/${novelId}-content-${pad}.json`;
+
+  const cached = CHUNK_CACHE.get(path);
+  if (cached) return cached;
+
+  // fetch() rather than import(): a template-literal import defeats tree-shaking
+  // and pulls every chunk into the server bundle (~225 MB). The bytes are already
+  // served statically because `npm run build` runs `cp -r data public/data`.
+  const base = await ownOrigin();
+  if (!base) throw new Error(`Cannot resolve origin to load ${path}`);
+
+  const res = await fetch(`${base}${path}`, { cache: "force-cache" });
+  if (!res.ok) throw new Error(`Chunk ${path} unavailable (HTTP ${res.status})`);
+  const chunk = (await res.json()) as Chapter[];
+
+  if (CHUNK_CACHE.size >= CHUNK_CACHE_MAX) {
+    const oldest = CHUNK_CACHE.keys().next();
+    if (!oldest.done) CHUNK_CACHE.delete(oldest.value);
+  }
+  CHUNK_CACHE.set(path, chunk);
+  return chunk;
 }
 
 function findMeta(novelId: string): NovelMeta | null {
