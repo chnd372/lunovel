@@ -47,27 +47,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const files = await fs.readdir(chaptersDir);
   const chapterRoutes: MetadataRoute.Sitemap = [];
 
-  await Promise.all(
-    files
-      .filter((f) => f.endsWith(".json") && !f.endsWith("-meta.json"))
-      .map(async (f) => {
-        const chunks = await readJSON<Chapter[]>(`data/chapters/${f}`);
-        for (const c of chunks) {
-          if (!registeredIds.has(c.novel_id)) continue;
-          const slug = idToSlug.get(c.novel_id) ?? c.novel_id;
-          // c.number may arrive as float ("957.0") from chunk JSON
-          const n = Number(c.number);
-          const num = Number.isInteger(n) ? n : Math.trunc(n);
-          if (!Number.isFinite(num)) continue;
-          chapterRoutes.push({
-            url: `${SITE}/read/${slug}/${num}`,
-            lastModified: c.published_at || now,
-            changeFrequency: "monthly",
-            priority: 0.5,
-          });
-        }
-      })
-  );
+  // ponytail: sequential, not Promise.all — 230 MB of chunk JSON parsed
+  // concurrently OOMs the 8 GB build container (SIGKILL). One file at a time
+  // keeps peak RSS at a single chunk. Upgrade path: enumerate from the static
+  // META map in lib/chunks.ts and drop fs entirely.
+  for (const f of files) {
+    if (!f.endsWith(".json") || f.endsWith("-meta.json")) continue;
+    const chunks = await readJSON<Chapter[]>(`data/chapters/${f}`);
+    for (const c of chunks) {
+      if (!registeredIds.has(c.novel_id)) continue;
+      const slug = idToSlug.get(c.novel_id) ?? c.novel_id;
+      // c.number may arrive as float ("957.0") from chunk JSON
+      const n = Number(c.number);
+      const num = Number.isInteger(n) ? n : Math.trunc(n);
+      if (!Number.isFinite(num)) continue;
+      chapterRoutes.push({
+        url: `${SITE}/read/${slug}/${num}`,
+        lastModified: c.published_at || now,
+        changeFrequency: "monthly",
+        priority: 0.5,
+      });
+    }
+  }
 
   return [...staticRoutes, ...novelRoutes, ...chapterRoutes];
 }
