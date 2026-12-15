@@ -584,5 +584,35 @@
     "created_at": "2026-12-13T00:00:00Z",
     "updated_at": "2026-12-14T00:00:00Z",
     "total_chapters": 1855
+  },
+  {
+    "id": "the-saint-who-refused-to-die",
+    "slug": "the-saint-who-refused-to-die",
+    "title": "The Saint Who Refused to Die",
+    "alt_titles": [
+      "苟圣！",
+      "Gou Sheng!",
+      "The Saint Who Refused to Die"
+    ],
+    "author": "不偷半日闲",
+    "status": "ongoing",
+    "type": "Web Novel",
+    "language": "id",
+    "original_language": "Chinese",
+    "genres": [
+      "Action",
+      "Adult",
+      "Fantasy",
+      "Martial Arts",
+      "Psychological",
+      "Xianxia"
+    ],
+    "description": "Saat Xu Yang terlempar ke dalam dunia bela diri yang kejam—di mana nyawa manusia dianggap lebih murah daripada rumput—satu-satunya impiannya hanyalah bertahan hidup cukup lama untuk bisa makan di waktu berikutnya.\n\nNamun, sebuah panel misterius bernama \"Panel Umur Panjang Jalur Bela Diri\" muncul di dalam benaknya. Panel tersebut menilai tindakan sehari-harinya, memberikan poin, dan menawarkan sesuatu yang jarang didapatkan oleh orang miskin: sebuah masa depan.\n\nSetiap poin membuka berbagai kemungkinan baru. Ia bisa memperpanjang usia, mempertajam daya tangkap, meningkatkan bakat alami, atau menguasai teknik bela diri yang biasanya membutuhkan waktu bertahun-tahun untuk dipelajari. Dari \"Sikap Agung Kura-kura-Ular\", \"Seni Tubuh Vajra\", hingga \"Kitab Pedang Hati Penjara Darah\"—puncak pencapaian yang tadinya mustahil kini perlahan berada dalam jangkauannya.\n\nAkan tetapi, kekuatan tidak ada artinya jika ia mati sebelum sempat meraihnya. Ia tidak pernah berniat menjadi legenda; ia hanya menolak untuk mati. Suatu hari nanti, dunia akan menjulukinya sebagai \"Orang Suci Bela Diri Abadi\".",
+    "rating": 8.2,
+    "release_year": 2025,
+    "cover": "/covers/the-saint-who-refused-to-die.jpg",
+    "created_at": "2026-12-15T00:00:00Z",
+    "updated_at": "2026-12-15T00:00:00Z",
+    "total_chapters": 632
   }
 ]

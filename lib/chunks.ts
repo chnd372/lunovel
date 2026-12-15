@@ -17,6 +17,7 @@ import jofdeMeta from "@/data/chapters/journey-of-the-fate-destroying-emperor-me
 import icsqMeta from "@/data/chapters/i-can-see-through-everything-meta.json";
 import nmtciMeta from "@/data/chapters/no-money-to-cultivate-immortality-meta.json";
 import qfiMeta from "@/data/chapters/the-quest-for-immortality-meta.json";
+import tswrtdMeta from "@/data/chapters/the-saint-who-refused-to-die-meta.json";
 
 interface ChapterMetaEntry {
   chunk_idx: number;
@@ -52,6 +53,7 @@ const META: Record<string, NovelMeta> = {
   "i-can-see-through-everything": icsqMeta as NovelMeta,
   "no-money-to-cultivate-immortality": nmtciMeta as NovelMeta,
   "the-quest-for-immortality": qfiMeta as NovelMeta,
+  "the-saint-who-refused-to-die": tswrtdMeta as NovelMeta,
 };
 
 /**
